@@ -21,7 +21,7 @@ const capabilities: Record<DriverCapability, {
     title: "One Tap Charge",
     lead: "Plug in, press start, done.",
     points: [
-      "No app to download, no account to create, no card to find",
+      "No app to download, no account to create, no QR to scan, no card to find",
       "The driver is identified before they reach the charger, over OCPI",
       "Runs inside your product, under your brand",
     ],
@@ -34,7 +34,6 @@ const capabilities: Record<DriverCapability, {
     points: [
       "Drivers pay afterwards for exactly what they used",
       "No pre-authorisation, no reserved funds, no waiting for money to come back",
-      "Charging Partners are paid on any session with a successful CDR",
       "Available to qualified Distribution Partners",
     ],
     href: "/blog/post-paid-ev-charging",
