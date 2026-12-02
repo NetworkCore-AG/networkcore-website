@@ -116,15 +116,15 @@ const DistributionPartners = () => (
   <div className="min-h-screen bg-background">
       <Helmet>
         <title>EV Charging for Distribution Partners | NetworkCore</title>
-        <meta name="description" content="Embed EV charging as a new revenue stream for distribution partners. NetworkCore offers convenient access to public charging networks with programmable commissions per session." />
+        <meta name="description" content="Embed EV charging inside your own app. NetworkCore offers convenient access to public charging networks through one integration, with two ways to buy." />
         <meta property="og:title" content="EV Charging for Distribution Partners | NetworkCore" />
-        <meta property="og:description" content="Embed EV charging as a new revenue stream for distribution partners. NetworkCore offers convenient access to public charging networks with programmable commissions per session." />
+        <meta property="og:description" content="Embed EV charging inside your own app. NetworkCore offers convenient access to public charging networks through one integration, with two ways to buy." />
         <meta property="og:image" content="https://networkcore.org/og/og-distribution-partners-hero.jpg" />
         <meta property="og:url" content="https://networkcore.org/distribution-partners" />
         <meta property="og:type" content="website" />
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content="EV Charging for Distribution Partners | NetworkCore" />
-        <meta name="twitter:description" content="Embed EV charging as a new revenue stream. Convenient access to public charging networks with programmable commissions." />
+        <meta name="twitter:description" content="Embed EV charging inside your own app. Convenient access to public charging networks through one integration." />
         <meta name="twitter:image" content="https://networkcore.org/og/og-distribution-partners-hero.jpg" />
         <link rel="canonical" href="https://networkcore.org/distribution-partners" />
         <script type="application/ld+json">{JSON.stringify({"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://networkcore.org/"},{"@type":"ListItem","position":2,"name":"Distribution Partners","item":"https://networkcore.org/distribution-partners"}]})}</script>

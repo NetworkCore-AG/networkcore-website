@@ -8916,7 +8916,7 @@ export const blogPosts: BlogPost[] = [
 
       <p>It applies the correct VAT treatment per session, per fee type, per jurisdiction. Energy at the applicable rate, service fees at the applicable rate, idle fees and parking fees at their respective rates. For the full breakdown of how this works across markets, see our reference on <a href="/blog/ev-charging-vat-explained" class="text-primary underline hover:no-underline">EV charging VAT explained</a>. In markets with real-time invoice certification — Mexico's CFDI stamping is the most advanced example — the platform handles submission to the tax authority and returns a legally valid invoice before the session's financial posting is complete.</p>
 
-      <p>It generates the invoices and evidence packs required by every tax and audit authority involved. The CPO receives the invoicing it needs for its VAT returns. The Distribution Partner receives commission documentation. Every session produces an immutable record — session ID, timestamp, location, energy delivered, tariff applied, revenue split, tax treatment, payment reference — archived for the retention period each jurisdiction requires.</p>
+      <p>It generates the invoices and evidence packs required by every tax and audit authority involved. The CPO receives the invoicing it needs for its VAT returns. The Distribution Partner receives the documentation for its side of the transaction. Every session produces an immutable record — session ID, timestamp, location, energy delivered, tariff applied, revenue split, tax treatment, payment reference — archived for the retention period each jurisdiction requires.</p>
 
       <p>It maintains the compliance framework across every market in which it operates. AML and KYC onboarding for every participant, sanctions and PEP screening, transaction monitoring, four-eyes approval for sensitive operational actions, immutable audit logging. The regulatory burden that would otherwise sit on every participant's balance sheet is centralised within the platform infrastructure.</p>
 
@@ -10093,7 +10093,7 @@ export const blogPosts: BlogPost[] = [
 
       <p>Understanding the <strong class="text-primary">charging app vs roaming hub</strong> distinction is essential for any organisation planning its EV charging strategy — whether building a consumer product or connecting to market infrastructure.</p>
 
-      <p><a href="/">NetworkCore</a> connects Distribution Partners with CPO networks through one API, handling session routing and control, payment capture, <a href="/blog/marketplace-revenue-models">revenue sharing</a>, and settlement automatically. For Distribution Partners looking to embed charging access without the overhead of managing roaming relationships individually, and for CPOs looking to diversify their demand channels without bespoke integrations per partner, this is precisely the layer that sits between the <strong class="text-primary">charging app</strong> and the market — and makes both work at scale.</p>
+      <p><a href="/">NetworkCore</a> connects Distribution Partners with CPO networks through one API, handling session routing and control, payment capture, <a href="/blog/marketplace-revenue-models">fund allocation</a>, and settlement automatically. For Distribution Partners looking to embed charging access without the overhead of managing roaming relationships individually, and for CPOs looking to diversify their demand channels without bespoke integrations per partner, this is precisely the layer that sits between the <strong class="text-primary">charging app</strong> and the market — and makes both work at scale.</p>
     `,
     featuredImage: "/blog/charging-app-vs-roaming-hub.jpg",
     category: "Infrastructure",
@@ -10490,7 +10490,7 @@ export const blogPosts: BlogPost[] = [
         <li>Session-level validation against updated price tables.</li>
         <li>Accurate VAT recalculation per transaction.</li>
         <li>Transparent settlement reconciliation.</li>
-        <li>Revenue sharing logic that adapts automatically.</li>
+        <li>Allocation logic that adapts automatically.</li>
       </ul>
 
       <p>Without a coherent financial backbone, dynamic pricing becomes administratively risky. Operators prefer static pricing because it simplifies reconciliation.</p>
@@ -10513,7 +10513,7 @@ export const blogPosts: BlogPost[] = [
         <li>Apply the correct real-time tariff.</li>
         <li>Record it accurately in the Charge Detail Record.</li>
         <li>Calculate tax correctly.</li>
-        <li>Allocate revenue shares without distortion.</li>
+        <li>Allocate funds without distortion.</li>
         <li>Settle funds without dispute.</li>
       </ul>
 
@@ -10695,7 +10695,7 @@ export const blogPosts: BlogPost[] = [
 
       <p>Third, CDR validation. The charging data must be reconciled against technical parameters to ensure accuracy and prevent disputes.</p>
 
-      <p>Fourth, financial logic. VAT is applied according to jurisdiction. Cross-border sessions require FX logic. Revenue shares are calculated in accordance with contractual agreements.</p>
+      <p>Fourth, financial logic. VAT is applied according to jurisdiction. Cross-border sessions require FX logic. Allocations are calculated in accordance with contractual agreements.</p>
 
       <p>Fifth, liquidity. Funds must be settled predictably to each party within defined payout cycles.</p>
 
@@ -10736,7 +10736,7 @@ export const blogPosts: BlogPost[] = [
 
       <p>For Distribution Partners — OEMs, fleets, rental companies, fintech platforms and mobility apps — settlement defines whether charging becomes viable as a revenue stream.</p>
 
-      <p>Embedding charging without structured settlement logic leads to financial opacity. Revenue shares become unclear. Tax liabilities become ambiguous. Cross-border operations become risky.</p>
+      <p>Embedding charging without structured settlement logic leads to financial opacity. Who is owed what becomes unclear. Tax liabilities become ambiguous. Cross-border operations become risky.</p>
 
       <p>A properly designed <strong class="text-primary">EV charging settlement layer</strong> allows Distribution Partners to participate economically in charging sessions without building internal financial clearing operations.</p>
 
@@ -10791,7 +10791,7 @@ export const blogPosts: BlogPost[] = [
         <li>The public tariff remains intact.</li>
         <li>The session is validated.</li>
         <li>Financial logic is applied.</li>
-        <li>Revenue shares are allocated automatically.</li>
+        <li>Funds are allocated automatically.</li>
         <li>Funds are distributed within predictable payout windows.</li>
       </ul>
 
@@ -10827,7 +10827,7 @@ export const blogPosts: BlogPost[] = [
 
       <ul>
         <li>Roaming becomes fragile.</li>
-        <li>Revenue sharing becomes contested.</li>
+        <li>Allocation becomes contested.</li>
         <li>Compliance becomes risky.</li>
       </ul>
 
@@ -11385,7 +11385,7 @@ export const blogPosts: BlogPost[] = [
       <ul>
         <li>The driver's payment is correctly captured.</li>
         <li>The public tariff is respected.</li>
-        <li>Revenue shares are allocated transparently.</li>
+        <li>Funds are allocated transparently.</li>
         <li>Taxes are applied accurately.</li>
         <li>Funds are remitted predictably.</li>
       </ul>
@@ -11489,7 +11489,7 @@ export const blogPosts: BlogPost[] = [
       <ul>
         <li>The public tariff remains the anchor.</li>
         <li>Payment is captured once.</li>
-        <li>Revenue shares are allocated automatically.</li>
+        <li>Funds are allocated automatically.</li>
         <li>VAT and FX logic are applied correctly.</li>
         <li>Invoices are emitted on behalf of CPOs, who remain the MoR.</li>
         <li>Funds are settled predictably.</li>
@@ -12276,7 +12276,7 @@ export const blogPosts: BlogPost[] = [
       <ul>
         <li>Roaming connectivity</li>
         <li>Financial clearing</li>
-        <li>Revenue sharing logic</li>
+        <li>Fund allocation logic</li>
         <li>Compliance automation</li>
         <li>Settlement discipline</li>
       </ul>
@@ -12965,7 +12965,7 @@ export const blogPosts: BlogPost[] = [
 
       <h2>NetworkCore: The Financial Infrastructure Layer for In-Car EV Charging</h2>
 
-      <p><a href="/">NetworkCore</a> was built on a specific insight: the EV charging industry had solved (or was solving) the technical interoperability problem through OCPI and ISO-15118 <a href="/blog/plug-and-charge-business-model">Plug & Charge</a>. What it had not solved was the financial layer. <a href="/blog/how-does-ev-charging-money-flow">How money moves</a> from driver to CPO, across currencies, across jurisdictions, through revenue-sharing arrangements, with automated VAT, at settlement speeds that actually work for CPO cash flow.</p>
+      <p><a href="/">NetworkCore</a> was built on a specific insight: the EV charging industry had solved (or was solving) the technical interoperability problem through OCPI and ISO-15118 <a href="/blog/plug-and-charge-business-model">Plug & Charge</a>. What it had not solved was the financial layer. <a href="/blog/how-does-ev-charging-money-flow">How money moves</a> from driver to CPO, across currencies, across jurisdictions, through multi-party settlement, with automated VAT, at settlement speeds that actually work for CPO cash flow.</p>
 
       <p>That is what NetworkCore does. It is the clearing, settlement, and financial infrastructure layer for <strong class="text-primary">in-car EV charging</strong> — operating between the driver's payment, the CPO's charging asset, and every intermediary in between.</p>
 
@@ -13228,7 +13228,7 @@ export const blogPosts: BlogPost[] = [
     title: "Charging as a Service Business Model: How Platforms Turn EV Charging Into Revenue Without Owning Infrastructure",
     excerpt: "The charging as a service business model allows digital platforms to offer EV charging to their users without owning infrastructure, while generating passive transaction revenue from the charging activity they already create.",
     content: `
-      <p><a href="/">NetworkCore</a> is a financial infrastructure company building the clearing and settlement layer beneath fragmented EV charging ecosystems. Our work focuses on the transaction layer of electrified mobility: pricing logic, routing of charging sessions, currency handling, tax compliance, and revenue sharing between the participants involved in each session. From that vantage point, the conclusion becomes clear:</p>
+      <p><a href="/">NetworkCore</a> is a financial infrastructure company building the clearing and settlement layer beneath fragmented EV charging ecosystems. Our work focuses on the transaction layer of electrified mobility: pricing logic, routing of charging sessions, currency handling, tax compliance, and fund allocation between the participants involved in each session. From that vantage point, the conclusion becomes clear:</p>
 
       <p>The <strong class="text-primary">charging as a service business model</strong> allows digital platforms to offer EV charging to their users without owning infrastructure, while generating passive transaction revenue from the charging activity they already create.</p>
 
@@ -13477,7 +13477,7 @@ export const blogPosts: BlogPost[] = [
 
       <p>When viewed through this lens, EV charging behaves less like energy infrastructure and more like a distributed payment network.</p>
 
-      <p>Each charging session contains the elements of a financial transaction: a price, a jurisdiction, a currency, tax treatment, and revenue sharing across participants.</p>
+      <p>Each charging session contains the elements of a financial transaction: a price, a jurisdiction, a currency, tax treatment, and allocation across participants.</p>
 
       <p>As discussed in <a href="/blog/ev-charging-payment-platform">EV charging payment platform</a> and <a href="/blog/how-does-ev-charging-money-flow">how does EV charging money flow</a>, the industry has largely solved technical connectivity but has not yet fully standardised financial settlement.</p>
 
@@ -14189,7 +14189,7 @@ export const blogPosts: BlogPost[] = [
       <ul>
         <li>Public pricing remains intact.</li>
         <li>Settlement is predictable.</li>
-        <li>Revenue sharing is transparent.</li>
+        <li>Allocation is transparent.</li>
         <li>Compliance is automated.</li>
       </ul>
 
@@ -14658,7 +14658,7 @@ export const blogPosts: BlogPost[] = [
     title: "CSMS vs Roaming vs Settlement: Understanding the Three Layers of EV Charging Infrastructure",
     excerpt: "CSMS manages chargers. Roaming connects networks. Settlement moves money. Only one of these determines whether the ecosystem scales sustainably.",
     content: `
-      <p>NetworkCore is a Swiss financial infrastructure company focused on building the clearing and settlement layer beneath fragmented EV charging markets. We work across OCPI-based roaming ecosystems, cross-border VAT regimes, and multi-party revenue-sharing structures. From that vantage point, we can state clearly:</p>
+      <p>NetworkCore is a Swiss financial infrastructure company focused on building the clearing and settlement layer beneath fragmented EV charging markets. We work across OCPI-based roaming ecosystems, cross-border VAT regimes, and multi-party settlement structures. From that vantage point, we can state clearly:</p>
 
       <p>CSMS, roaming, and settlement are three distinct layers of EV charging infrastructure — and confusing them is one of the main reasons the industry struggles with economic coherence.</p>
 
@@ -14886,7 +14886,7 @@ export const blogPosts: BlogPost[] = [
     title: "EV Roaming Hub: Data Roaming Was Step One. Financial Roaming Is Step Two.",
     excerpt: "An EV roaming hub that only moves data is incomplete. The future of the EV roaming hub is financial roaming — not just data interoperability.",
     content: `
-      <p>NetworkCore is a Swiss-based financial infrastructure company building the clearing and settlement layer for fragmented EV charging markets. We operate at the transaction level — structuring pricing logic, routing, FX, VAT and compliance, revenue sharing, and settlement — not at the hardware layer. From that position, we can state clearly:</p>
+      <p>NetworkCore is a Swiss-based financial infrastructure company building the clearing and settlement layer for fragmented EV charging markets. We operate at the transaction level — structuring pricing logic, routing, FX, VAT and compliance, fund allocation, and settlement — not at the hardware layer. From that position, we can state clearly:</p>
 
       <p>An <strong class="text-primary">EV roaming hub</strong> that only moves data is incomplete. The future of the <strong class="text-primary">EV roaming hub</strong> is financial roaming — not just data interoperability.</p>
 
@@ -15841,7 +15841,7 @@ export const blogPosts: BlogPost[] = [
 
       <h3>How NetworkCore Approaches Roaming</h3>
 
-      <p><a href="/">NetworkCore</a> includes EV roaming as a core function — enabling many-to-many connectivity between operators and distribution platforms — but it does not treat roaming as a standalone product. Roaming is integrated into a broader transactional model that handles settlement and revenue sharing.</p>
+      <p><a href="/">NetworkCore</a> includes EV roaming as a core function — enabling many-to-many connectivity between operators and distribution platforms — but it does not treat roaming as a standalone product. Roaming is integrated into a broader transactional model that handles settlement and allocation.</p>
 
       <p>Importantly, NetworkCore does not charge for roaming. There are no fixed fees, no subscription costs, and no pay-to-connect structures for CPOs or DPs. The model is purely transactional. If charging happens, value is created for all parties. If it doesn't, there are no fixed costs.</p>
 
@@ -17652,7 +17652,7 @@ export const blogPosts: BlogPost[] = [
         <li>Connects fleet demand to existing charging supply</li>
         <li>Works across public, private, and fast-charging networks</li>
         <li>Operates as a roaming, clearing, and settlement layer</li>
-        <li>Handles money, FX, VAT, and revenue sharing</li>
+        <li>Handles money, FX, VAT, and fund allocation</li>
       </ul>
 
       <p>Fleets and the platforms that serve them integrate once and gain access to charging everywhere vehicles go. Best of all, they get to work with transparent and predictable public charging prices.</p>
@@ -18177,7 +18177,7 @@ export const blogPosts: BlogPost[] = [
 
       <p>A CSMS controls charger availability, pricing logic, firmware updates, fault detection, and session monitoring. Without a CSMS, chargers cannot be operated reliably or at scale. For CPOs, this platform is essential.</p>
 
-      <p>However, a CSMS is fundamentally <strong>supply-side software</strong>. It manages hardware, not markets. It does not bring drivers, monetise demand, or solve cross-network interoperability on its own. Nor does it handle financial settlement, VAT, or revenue sharing across partners.</p>
+      <p>However, a CSMS is fundamentally <strong>supply-side software</strong>. It manages hardware, not markets. It does not bring drivers, monetise demand, or solve cross-network interoperability on its own. Nor does it handle financial settlement, VAT, or fund allocation across partners.</p>
 
       <p>In other words, a CSMS keeps chargers running — but it does not make charging a scalable business.</p>
 
@@ -18225,7 +18225,7 @@ export const blogPosts: BlogPost[] = [
 
       <p>It connects demand from anywhere — apps, OEMs, fleets, insurers — to supply everywhere, including public chargers, parking lots, government infrastructure, private homes, gyms, and fast-charging hubs.</p>
 
-      <p>Every charging session routed through NetworkCore is authorised, cleared, invoiced, revenue-shared, FX-converted, and settled automatically. This turns EV charging into a true service layer rather than fragmented infrastructure.</p>
+      <p>Every charging session routed through NetworkCore is authorised, cleared, invoiced, allocated, FX-converted, and settled automatically. This turns EV charging into a true service layer rather than fragmented infrastructure.</p>
 
       <h2>A Business Model That Aligns the Entire Ecosystem</h2>
 
@@ -18723,7 +18723,7 @@ export const blogPosts: BlogPost[] = [
         <li>Automated clearing and settlement</li>
         <li>Multi-currency FX handling</li>
         <li>VAT-compliant invoicing</li>
-        <li>Revenue sharing between participants</li>
+        <li>Fund allocation between participants</li>
         <li>Fast, predictable payouts</li>
         <li>Audit-ready reporting</li>
       </ul>
@@ -18913,7 +18913,7 @@ export const blogPosts: BlogPost[] = [
       <ul>
         <li>Create <strong>monetisation paths</strong> for these distribution partners</li>
         <li>Connect multiple demand sources to multiple supply owners</li>
-        <li>Handle revenue sharing, settlement, FX, or VAT</li>
+        <li>Handle fund allocation, settlement, FX, or VAT</li>
         <li>Scale easily across borders</li>
       </ul>
 
@@ -19015,7 +19015,7 @@ export const blogPosts: BlogPost[] = [
         <li>Settlement</li>
         <li>FX</li>
         <li>VAT handling</li>
-        <li>Revenue sharing</li>
+        <li>Fund allocation</li>
       </ul>
 
       <p>directly into the transaction flow. This transforms roaming from a technical bridge into a <strong>complete market infrastructure</strong>.</p>
@@ -19117,7 +19117,7 @@ export const blogPosts: BlogPost[] = [
       <ul>
         <li>Charging access is universal</li>
         <li>Financial flows are automated</li>
-        <li>Revenue sharing is transparent</li>
+        <li>Allocation is transparent</li>
         <li>Compliance is embedded by design</li>
       </ul>
 
@@ -19151,7 +19151,7 @@ export const blogPosts: BlogPost[] = [
         <li>Fast payout cycles</li>
         <li>Embedded VAT and invoicing</li>
         <li>Open roaming standards</li>
-        <li>Transparent revenue sharing</li>
+        <li>Transparent fund allocation</li>
         <li>Real-time analytics and reporting</li>
       </ul>
 

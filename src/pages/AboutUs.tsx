@@ -100,7 +100,7 @@ const AboutUs = () => {
                 Public EV charging is the proof. The same architecture extends naturally into Vehicle-to-Grid services, microgrids and distributed energy, micromobility, smart city infrastructure, and any other ecosystem where the question of who pays whom, when, and in what currency, has no good answer today.
               </p>
               <p className="text-lg text-muted-foreground leading-relaxed mb-6">
-                NetworkCore's long-term ambition is to become the programmable clearing, settlement, and revenue-sharing network for the physical economy. EV charging is where we start.
+                NetworkCore's long-term ambition is to become the programmable clearing and settlement network for the physical economy. EV charging is where we start.
               </p>
               <p className="text-lg text-muted-foreground leading-relaxed">
                 Solved well, this makes EV charging cheaper and more equitable everywhere it operates. That is the point.

@@ -39,15 +39,15 @@ const Index = () => {
     <div className="min-h-screen bg-background">
       <Helmet>
         <title>NetworkCore - The Growth Engine for EV Charging</title>
-        <meta name="description" content="NetworkCore is the growth engine for EV charging. One integration for pricing, routing, payment capture, revenue sharing, and settlement between CPOs and distribution partners." />
+        <meta name="description" content="NetworkCore is the growth engine for EV charging. One integration for pricing, routing, payment capture and settlement between CPOs and distribution partners." />
         <meta property="og:title" content="NetworkCore - The Growth Engine for EV Charging" />
-        <meta property="og:description" content="NetworkCore is the growth engine for EV charging. One integration for pricing, routing, payment capture, revenue sharing, and settlement between CPOs and distribution partners." />
+        <meta property="og:description" content="NetworkCore is the growth engine for EV charging. One integration for pricing, routing, payment capture and settlement between CPOs and distribution partners." />
         <meta property="og:image" content="https://networkcore.org/images/og-image.jpg" />
         <meta property="og:url" content="https://networkcore.org/" />
         <meta property="og:type" content="website" />
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content="NetworkCore - The Growth Engine for EV Charging" />
-        <meta name="twitter:description" content="One integration for pricing, routing, payment capture, revenue sharing, and settlement between CPOs and distribution partners." />
+        <meta name="twitter:description" content="One integration for pricing, routing, payment capture and settlement between CPOs and distribution partners." />
         <meta name="twitter:image" content="https://networkcore.org/images/og-image.jpg" />
         <link rel="canonical" href="https://networkcore.org/" />
       </Helmet>
