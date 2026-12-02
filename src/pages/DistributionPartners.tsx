@@ -96,7 +96,7 @@ const benefits = [
 const dpFaqs = [
   {
     "question": "What does it cost?",
-    "answer": "Setup, integration, API access and the front-end module are included, with no subscription and no launch cost. We work with two models: Public Price and Wholesale Price. On public price, access to the whole network is free. On wholesale price, we charge you a small commission per transaction."
+    "answer": "Setup, integration, API access and the front-end module are included, with no subscription and no launch cost. We work with two models: Public Price and Wholesale Price. On public price, access to the whole network is free. On wholesale price, we charge you a small commission per transaction. Standard support is included. Partners who want or need a dedicated member inside NetworkCore can add an extra service tier, scoped and priced separately."
   },
   {
     "question": "How do drivers see this in my app? Is it my brand?",
