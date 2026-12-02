@@ -211,7 +211,7 @@ export const blogPosts: BlogPost[] = [
     category: "Strategy",
     author: "NetworkCore Team",
     publishedAt: "2026-12-02",
-    published: false,
+    published: true,
     metaTitle: "EV Charging Future Trends 2027 | NetworkCore",
     metaDescription: "Six EV charging trends for 2027: the profitability reckoning, the AFIR power step, AC and DC splitting apart, energy arbitrage, honest metrics, and why access decides the rest.",
     tags: ["EV Charging Future Trends 2027", "Strategy", "Charge Point Operators", "Utilisation", "Energy", "Roaming"]
