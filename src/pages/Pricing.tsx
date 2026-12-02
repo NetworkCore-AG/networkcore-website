@@ -132,7 +132,7 @@ const Pricing = () => {
         <div className="hero-lead-grid">
           <div className="hero-lead-copy">
             <h1 className="mb-6 text-3xl font-light leading-tight text-background md:text-4xl lg:text-5xl">Nobody Pays to Be Here</h1>
-            <p className="max-w-3xl text-lg font-light leading-relaxed text-background/80 md:text-xl">A sales channel, not a platform. No subscriptions, no setup, no integration cost. The only money that moves is a share of a session that already happened.</p>
+            <p className="max-w-3xl text-lg font-light leading-relaxed text-background/80 md:text-xl">A sales channel, not a platform. No subscriptions, no setup, no integration cost. The money that moves is a share of a session that already happened. Anything beyond that is optional.</p>
           </div>
           <div id="pricing-contact" className="hero-lead-form scroll-mt-24"><ContactForm heroMode compact /></div>
         </div>
