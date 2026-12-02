@@ -63,6 +63,10 @@ export function getBlogSlugs(): string[] {
  * updatedAt when it has been revised, otherwise its publishedAt. Using the
  * source file's git mtime for every post would claim all 150 changed
  * whenever one of them does.
+ *
+ * Drafts (published: false) are excluded. They have no route at runtime, so
+ * listing one would put a URL in the sitemap and prerender an empty page,
+ * which then fails the SEO check for a missing title and h1.
  */
 export function getBlogEntries(): Array<{ slug: string; lastmod: string }> {
   const file = path.resolve(__dirname, "../src/data/blogPosts.ts");
@@ -75,6 +79,7 @@ export function getBlogEntries(): Array<{ slug: string; lastmod: string }> {
   while ((block = blockRe.exec(content)) !== null) {
     const text = block[0];
     if (text.includes("canonicalPath")) continue;
+    if (/^ {4}published:\s*false/m.test(text)) continue;
     const m = /^ {4}slug:\s*["']([^"']+)["']/m.exec(text);
     if (!m) continue;
     const updated = /^ {4}updatedAt:\s*["']([^"']+)["']/m.exec(text);
