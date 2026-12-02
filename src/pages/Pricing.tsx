@@ -30,6 +30,15 @@ const distributionPartnerRows = [
   { label: "Everything else", value: "Included" },
 ];
 
+const serviceTierRows = [
+  { label: "What it is", value: "A named member of the NetworkCore team inside your programme. One point of contact, not a ticket queue." },
+  { label: "Who it is for", value: "OEMs and partners running charging across several products or markets, or carrying their own support, compliance or launch obligations." },
+  { label: "What it covers", value: "Programme management across the products you run, integration support beyond launch, and product scope shaped around what you are building." },
+  { label: "Which products", value: "Any combination of Just Charge, Charging Links and Charge Pack, including features built for your deployment." },
+  { label: "What it does not change", value: "Network access, per-session economics and settlement stay exactly as above." },
+  { label: "What it costs", value: "Scoped to the products you use and the markets you run in. Agreed with you before anything is signed." },
+];
+
 const comparisonRows = [
   { label: "Joining fee", traditional: "Yes", networkCore: "Included" },
   { label: "Annual platform fee", traditional: "Yes, regardless of volume", networkCore: "Included" },
@@ -123,7 +132,7 @@ const Pricing = () => {
         <div className="hero-lead-grid">
           <div className="hero-lead-copy">
             <h1 className="mb-6 text-3xl font-light leading-tight text-background md:text-4xl lg:text-5xl">Nobody Pays to Be Here</h1>
-            <p className="max-w-3xl text-lg font-light leading-relaxed text-background/80 md:text-xl">A sales channel, not a platform. No subscriptions, no setup, no integration cost. The only money that moves is a share of a session that already happened.</p>
+            <p className="max-w-3xl text-lg font-light leading-relaxed text-background/80 md:text-xl">A sales channel, not a platform. No subscriptions, no setup, no integration cost. The money that moves is a share of a session that already happened. Anything beyond that is optional.</p>
           </div>
           <div id="pricing-contact" className="hero-lead-form scroll-mt-24"><ContactForm heroMode compact /></div>
         </div>
@@ -144,9 +153,11 @@ const Pricing = () => {
           <PricingTable rows={distributionPartnerRows} />
         </div>
       </section>
-      <section className="py-24 md:py-36">
-        <div className="mx-auto max-w-4xl px-4 text-center sm:px-6 lg:px-8">
-          <p className="text-3xl font-light leading-tight text-foreground md:text-5xl">We Only Earn When You Earn</p>
+      <section className="py-20 md:py-28">
+        <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
+          <h2 className="mb-3 text-center text-3xl font-light text-foreground md:text-4xl">Dedicated Service Tier</h2>
+          <p className="mb-10 text-center text-lg font-light leading-relaxed text-muted-foreground">Optional. Access to the network is free either way.</p>
+          <PricingTable rows={serviceTierRows} />
         </div>
       </section>
       <PageFaqSection items={pricingFaqs} background="muted" />

@@ -124,6 +124,13 @@ const EvChargingForOems = () => (
         </div>
       </div>
     </section>
+    <section className="py-20">
+      <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
+        <h2 className="mb-8 text-3xl font-light text-foreground md:text-4xl">A Named Team, Not a Ticket Queue</h2>
+        <p className="mb-6 max-w-3xl text-lg font-light leading-relaxed text-foreground">An OEM programme is not an API integration with a support address attached. Launch windows are fixed, homologation is unforgiving, and the people who need answers are inside your organisation, not ours.</p>
+        <p className="max-w-3xl text-lg font-light leading-relaxed text-foreground">An extra service tier gives your programme a named member of the NetworkCore team: one point of contact through integration and launch, programme management across the products you run, and product scope shaped around what you are actually shipping. Network access and per-session economics are unchanged. The scope and the fee are agreed with you before anything is signed.</p>
+      </div>
+    </section>
     <section id="apply" className="scroll-mt-24 py-20">
       <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
         <h2 className="mb-10 text-center text-3xl font-light text-foreground md:text-4xl">Become an OEM Partner</h2>
