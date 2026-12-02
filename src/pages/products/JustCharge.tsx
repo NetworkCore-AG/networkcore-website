@@ -4,6 +4,7 @@ import { Helmet } from "react-helmet-async";
 import { Link } from "react-router-dom";
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
+import DriverExperienceSection from "@/components/DriverExperienceSection";
 import ProcessDiagram from "@/components/how-it-works/ProcessDiagram";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
@@ -45,6 +46,8 @@ const specifications = [
   ["Session control", "Start, stop, monitor"],
   ["Front end", "Pre-built module, or build your own"],
   ["Authentication", "Your users, your identity system"],
+  ["Starting a session", "One Tap: identity and payment travel with the driver"],
+  ["Payment timing", "Pre-authorisation, or post-paid for qualified partners"],
   ["Pricing", "Public price or wholesale, per operator"],
   ["Settlement", "Automatic, multi-currency"],
   ["Launch", "Weeks, not quarters"],
@@ -135,6 +138,8 @@ const JustCharge = () => {
           <div className="mt-16"><ProcessDiagram kind="distribution-partner" /></div>
         </div>
       </section>
+
+      <DriverExperienceSection />
 
       <section className="py-20 md:py-28">
         <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
