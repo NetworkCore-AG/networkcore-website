@@ -1,6 +1,6 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
-  "buildCommand": "npm install -g bun && npm install && vite build && bun scripts/prerender.ts && bun scripts/verify-seo.ts",
+  "buildCommand": "rm -rf dist && npm install -g bun && npm install && vite build && bun scripts/prerender.ts && bun scripts/verify-seo.ts",
   "installCommand": "echo 'install handled in buildCommand'",
   "outputDirectory": "dist",
   "framework": null,

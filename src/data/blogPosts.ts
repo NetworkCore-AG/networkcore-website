@@ -207,7 +207,7 @@ export const blogPosts: BlogPost[] = [
 
       <p><a href="/#contact" class="text-primary underline hover:no-underline">Talk to our team →</a> · <a href="/how-it-works" class="text-primary underline hover:no-underline">See how it works →</a></p>
     `,
-    featuredImage: "/images/blog/ev-charging-future-trends-2027.jpg",
+    featuredImage: "/images/blog/ev-charging-future-trends-2027-marmont.jpg",
     category: "Strategy",
     author: "NetworkCore Team",
     publishedAt: "2026-12-02",
