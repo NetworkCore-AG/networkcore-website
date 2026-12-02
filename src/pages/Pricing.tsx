@@ -12,7 +12,7 @@ const chargingPartnerRows = [
   { label: "Payment processing", value: "Included, no separate gateway or card fees" },
   { label: "Invoicing compliance", value: "Included" },
   { label: "Chargeback and dispute handling", value: "Included" },
-  { label: "Commercial model", value: "Public price or wholesale, per partner" },
+  { label: "Commercial model", value: "Public price and/or wholesale, per partner" },
   { label: "Public price commission", value: "One per-session commission, agreed with you before launch, applied only on the incremental sessions we bring you." },
   { label: "Wholesale price commission", value: "Free, you receive 100% of the price you set." },
   { label: "Settlement", value: "Fast, in your chosen currency" },
