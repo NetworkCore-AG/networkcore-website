@@ -16,20 +16,23 @@ const Footer = () => {
   const { lang } = useParams();
 
   const navItems: { href: string; label: string; external?: boolean; highlight?: boolean; theme?: 'cp' | 'dp' }[] = [
-    { href: '/charging-partners', label: 'Charging Partners', highlight: true, theme: 'cp' },
-    { href: '/distribution-partners', label: t('navigation.distributionPartners', 'Distribution Partners'), highlight: true, theme: 'dp' },
+    { href: 'https://partners.networkcore.org/login', label: 'Sign In', external: true },
+    { href: '/#contact', label: `${t('navigation.contactUs', 'Contact Us')} / Sign Up` },
+    { href: '/pricing', label: t('navigation.pricing', 'Pricing') },
+    { href: '/blog', label: t('navigation.blog', 'Blog') },
     { href: 'https://developers.networkcore.org/cpo/onboarding.html', label: 'OCPI Documentation', external: true },
     { href: 'https://developers.networkcore.org/dp-api/reference.html', label: 'API Documentation', external: true },
-    { href: '/blog', label: t('navigation.blog', 'Blog') },
-    { href: 'https://partners.networkcore.org/login', label: 'Sign In', external: true },
-    { href: '/#contact', label: t('navigation.contactUs', 'Contact Us') },
+    { href: 'https://status.networkcore.org/', label: 'Status Page', external: true },
   ];
 
-  const productItems: { href: string | null; label: string; theme: 'cp' | 'dp' | 'pack' | 'direct' | 'both'; badge?: string }[] = [
+  const productItems: { href?: string | null; label?: string; theme?: 'cp' | 'dp' | 'pack' | 'direct' | 'both'; badge?: string; divider?: boolean }[] = [
     { href: '/products/network-access', label: 'Network Access', theme: 'cp' },
     { href: '/products/just-charge', label: 'Just Charge', theme: 'dp' },
     { ...chargingLinksProduct, theme: 'dp' },
     { href: '/products/charge-pack', label: 'Charge Pack', theme: 'both' },
+    { divider: true },
+    { href: '/charging-partners', label: 'Charging Partners', theme: 'cp' },
+    { href: '/distribution-partners', label: t('navigation.distributionPartners', 'Distribution Partners'), theme: 'dp' },
   ];
 
   const aboutItems: { href: string; label: string; external?: boolean }[] = [
@@ -58,51 +61,15 @@ const Footer = () => {
         {/* Four-column link layout */}
         <div className="relative z-10 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 pb-8 mb-8 border-b border-border">
 
-          {/* Col 1: Ecosystem Access */}
-          <div>
-            <p className="text-sm font-bold text-foreground mb-3">Ecosystem Access</p>
-            <ul className="space-y-2">
-              {navItems.map((item) => {
-                 const hoverBg = item.highlight ? `identity-${item.theme ?? 'cp'} identity-highlight` : 'hover:bg-muted/30';
-
-                return (
-                  <li
-                    key={item.href}
-                    className={`
-                      flex items-center px-3 rounded-md transition-all duration-200
-                      ${item.highlight
-                        ? `h-8 text-foreground hover:translate-x-1 hover:shadow-soft ${hoverBg}`
-                        : `h-7 ${hoverBg} hover:translate-x-0.5`}
-                    `}
-                  >
-                    {item.external ? (
-                      <a
-                        href={item.href}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="text-sm text-foreground hover:text-foreground/70 transition-colors"
-                      >
-                        {item.label}
-                      </a>
-                    ) : (
-                      <Link
-                        to={item.href.startsWith('/#') ? makePath('/') + item.href.substring(1) : makePath(item.href)}
-                        className="text-sm text-foreground hover:text-foreground/70 transition-colors"
-                      >
-                        {item.label}
-                      </Link>
-                    )}
-                  </li>
-                );
-              })}
-            </ul>
-          </div>
-
-          {/* Col 2: Products */}
+          {/* Col 1: Products */}
           <div>
             <p className="text-sm font-bold text-foreground mb-3">Products</p>
             <ul className="space-y-2">
-              {productItems.map((item) => {
+              {productItems.map((item, index) => {
+                if (item.divider) {
+                  return <li key={`divider-${index}`} aria-hidden="true" className="mx-3 my-1 border-t border-border" />;
+                }
+
                  const identityClass = `identity-${item.theme} identity-highlight`;
 
                 const label = (
@@ -136,6 +103,46 @@ const Footer = () => {
                       </Link>
                     ) : (
                       label
+                    )}
+                  </li>
+                );
+              })}
+            </ul>
+          </div>
+
+          {/* Col 2: Ecosystem Access */}
+          <div>
+            <p className="text-sm font-bold text-foreground mb-3">Ecosystem Access</p>
+            <ul className="space-y-2">
+              {navItems.map((item) => {
+                 const hoverBg = item.highlight ? `identity-${item.theme ?? 'cp'} identity-highlight` : 'hover:bg-muted/30';
+
+                return (
+                  <li
+                    key={item.href}
+                    className={`
+                      flex items-center px-3 rounded-md transition-all duration-200
+                      ${item.highlight
+                        ? `h-8 text-foreground hover:translate-x-1 hover:shadow-soft ${hoverBg}`
+                        : `h-7 ${hoverBg} hover:translate-x-0.5`}
+                    `}
+                  >
+                    {item.external ? (
+                      <a
+                        href={item.href}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="text-sm text-foreground hover:text-foreground/70 transition-colors"
+                      >
+                        {item.label}
+                      </a>
+                    ) : (
+                      <Link
+                        to={item.href.startsWith('/#') ? makePath('/') + item.href.substring(1) : makePath(item.href)}
+                        className="text-sm text-foreground hover:text-foreground/70 transition-colors"
+                      >
+                        {item.label}
+                      </Link>
                     )}
                   </li>
                 );
