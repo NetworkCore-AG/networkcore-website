@@ -2,7 +2,6 @@ import { Helmet } from "react-helmet-async";
 import { Network, Smartphone, Mail, CalendarCheck, MapPin, Headphones, FlaskConical, Zap, Code2, UserRoundCheck, ChartNoAxesCombined, Layers, CircleDollarSign, Infinity } from "lucide-react";
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
-import DriverExperienceSection from "@/components/DriverExperienceSection";
 import { Button } from "@/components/ui/button";
 import DistributionPartnerPricing from "@/components/DistributionPartnerPricing";
 import ChargingLinksBrochureForm from "@/components/forms/ChargingLinksBrochureForm";
@@ -36,7 +35,6 @@ const specifications = [
   ["Creation", "CSV or REST API"],
   ["Scope", "Whole network, operator, region, or single site"],
   ["Driver requirement", "None. No app, no account"],
-  ["Starting a session", "One Tap: identity and payment travel with the driver"],
   ["Payment", "Card, at the link (more payment methods will come)"],
   ["Pricing", "Public price"],
   ["Validity", "Open-ended or time-limited"],
@@ -91,8 +89,6 @@ export default function ChargingLinks() {
           </div>
         </div>
       </section>
-
-      <DriverExperienceSection items={["one-tap"]} description="A link removes the app. One Tap removes everything else the driver would otherwise have to do at the charger." />
 
       <section className="py-20 md:py-28">
         <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
