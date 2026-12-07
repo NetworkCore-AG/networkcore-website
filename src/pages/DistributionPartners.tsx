@@ -3,6 +3,7 @@ import { Link } from "react-router-dom";
 import { ArrowRight, Car, Wallet, Truck, KeyRound, ParkingCircle, Plane, Building2, Shield, Landmark, Network, Palette, Plug, Route, Headphones } from "lucide-react";
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
+import DemoVideoSection from "@/components/DemoVideoSection";
 import { Button } from "@/components/ui/button";
 import PartnerSignupForm from "@/components/forms/PartnerSignupForm";
 import DistributionPartnerPricing from "@/components/DistributionPartnerPricing";
@@ -165,6 +166,18 @@ const DistributionPartners = () => (
         </div>
       </div>
     </section>
+
+    <DemoVideoSection
+      title="See the Distribution Partner Portal"
+      description="A short walkthrough of what charging looks like inside your own operation: the network you reach, the drivers using it, and what you pay."
+      src="/videos/distribution-partner-walkthrough.mp4"
+      poster="/images/video/distribution-partner-walkthrough.jpg"
+      points={[
+        "Every session your drivers run, across every operator you reach",
+        "Wholesale terms you request and agree per charging partner",
+        "What you owe, what you have paid, and when the next transfer lands",
+      ]}
+    />
 
     <section className="py-20">
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">

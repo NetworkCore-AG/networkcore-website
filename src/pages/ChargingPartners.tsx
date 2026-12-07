@@ -2,6 +2,7 @@ import { Helmet } from "react-helmet-async";
 import { Link } from "react-router-dom";
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
+import DemoVideoSection from "@/components/DemoVideoSection";
 import ProcessDiagram from "@/components/how-it-works/ProcessDiagram";
 import PageFaqSection from "@/components/PageFaqSection";
 import {
@@ -168,6 +169,18 @@ const ChargingPartners = () => {
           </p>
         </div>
       </section>
+
+      <DemoVideoSection
+        title="See the Charging Partner Portal"
+        description="A short walkthrough of what you get on day one: your chargers, your sessions, your money, and the partners sending you drivers."
+        src="/videos/charging-partner-walkthrough.mp4"
+        poster="/images/video/charging-partner-walkthrough.jpg"
+        points={[
+          "Live view of every station and session across your network",
+          "Terms you propose and manage per distribution partner",
+          "Payouts, invoices and the full lifecycle of each session",
+        ]}
+      />
 
       {/* What you get */}
       <section className="py-20 md:py-28">
