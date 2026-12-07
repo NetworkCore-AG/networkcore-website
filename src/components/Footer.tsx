@@ -112,7 +112,7 @@ const Footer = () => {
 
           {/* Col 2: Ecosystem Access */}
           <div>
-            <p className="text-sm font-bold text-foreground mb-3">Ecosystem Access</p>
+            <p className="px-3 text-sm font-bold text-foreground mb-3">Ecosystem Access</p>
             <ul className="space-y-2">
               {navItems.map((item) => {
                  const hoverBg = item.highlight ? `identity-${item.theme ?? 'cp'} identity-highlight` : 'hover:bg-muted/30';
