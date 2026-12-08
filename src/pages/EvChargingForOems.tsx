@@ -4,6 +4,7 @@ import { Car, Globe, Eye, Settings, Route, Landmark, Gauge, Cpu, Receipt, Buildi
 import { Button } from "@/components/ui/button";
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
+import DriverExperienceSection from "@/components/DriverExperienceSection";
 import PageFaqSection from "@/components/PageFaqSection";
 import PartnerSignupForm from "@/components/forms/PartnerSignupForm";
 import DistributionPartnerPricing from "@/components/DistributionPartnerPricing";
@@ -112,6 +113,11 @@ const EvChargingForOems = () => (
         </div>
       </div>
     </section>
+    <DriverExperienceSection
+      title="The Capabilities Behind It"
+      description="Two things decide whether charging feels like part of the car or a detour into somebody else's app."
+    />
+
     <section className="py-20">
       <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
         <h2 className="mb-12 text-center text-3xl font-light text-foreground md:text-4xl">Designed for Low-Risk Adoption</h2>
