@@ -188,10 +188,10 @@ const SecurityCompliance = () => {
 
             <Section title="Availability & Service Levels">
               <p>
-                NetworkCore targets <span className="text-foreground font-medium">99.90% monthly availability</span> for its Core Transaction APIs, measured at NetworkCore&rsquo;s system boundary. Availability excludes scheduled maintenance notified in advance, partner-caused incidents, third-party service failures, and force majeure. Where monthly availability falls below target, service credits apply against platform fees on a published scale.
+                NetworkCore targets <span className="text-foreground font-medium">99.90% monthly availability</span> for its Core Transaction APIs, measured at NetworkCore&rsquo;s system boundary. This is an operational target rather than a guarantee, and service credits are the sole remedy for unavailability. Availability excludes scheduled maintenance notified in advance, partner-caused incidents, third-party service failures including banking and SPEI networks, and force majeure. Where monthly availability falls below target, credits apply on a published scale against net fees paid for the affected services.
               </p>
               <p>
-                <span className="text-foreground font-medium">Incident response is tiered by severity.</span> Critical incidents carry a 30-minute response target with hourly updates until resolution, and a root cause analysis follows every one. Lower severities carry correspondingly longer targets, all within business hours in CET.
+                <span className="text-foreground font-medium">Incident response is tiered by severity.</span> Critical incidents carry a 30-minute response target with hourly updates until resolution, and a root cause analysis follows every one. Lower severities carry correspondingly longer targets. Second-line support runs on business days, 09:00 to 18:00 Mexico City time.
               </p>
               <p>
                 <span className="text-foreground font-medium">Breaking API changes carry a minimum of 90 days&rsquo; notice</span>, and deprecated functionality remains supported for six months following that notice. Emergency changes are reserved for security and system integrity.
