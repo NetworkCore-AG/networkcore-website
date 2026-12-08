@@ -63,6 +63,144 @@ export const calculateReadingTime = (content: string): number => {
 // Add your blog posts here - newest first
 export const blogPosts: BlogPost[] = [
   {
+    slug: "ev-charging-backend",
+    title: "EV Charging Backend: What You Actually Need, and Why It Is Lighter Than You Think",
+    excerpt: "The word backend implies a control system you staff and sit in. That describes exactly one kind of business. For everyone else the backend you need is informational and fiscal: see what happened, hold the documents that prove it, and almost never open it.",
+    content: `
+<p>The conclusion first: the phrase <strong class="text-primary">EV charging backend</strong> carries an assumption that quietly costs companies a great deal of money. It implies a control system: a platform with dashboards, alerts, configuration screens, and a team whose job is to sit in it. That is an accurate description of exactly one kind of backend, the one that runs physical chargers, and only one kind of business genuinely needs it.</p>
+
+<p>For everyone else, and that is most participants in charging, the backend you actually need is not a control system at all. It is an informational and fiscal layer: a place to see what happened and to get the documents that prove it. Sessions, energy, spend, locations, settlement statements, invoices in and out, tax records. Things you look at and download, not things you operate.</p>
+
+<p>Getting that distinction right determines whether charging is a feature of your business or a department within it.</p>
+
+<h2>Three things called the same word</h2>
+
+<p>Briefly, because the taxonomy matters even if the detail is covered elsewhere.</p>
+
+<p><strong class="text-primary">The charger backend.</strong> The CSMS or CPMS. It speaks <a href="https://openchargealliance.org/renewed-ocpp-certification-program-launched/" target="_blank" rel="noopener noreferrer" class="text-primary underline hover:no-underline">OCPP</a> to physical hardware, monitors status, pushes firmware, manages load, configures tariffs. This is what most people mean by EV charging backend, and it is a genuine operational system requiring genuine operational staff.</p>
+
+<p><strong class="text-primary">The network backend.</strong> The layer connecting one platform to another over OCPI, so drivers can charge across networks and demand can reach supply.</p>
+
+<p><strong class="text-primary">The financial backend.</strong> The layer that moves and divides money, applies tax, produces invoices, settles parties and reconciles every unit of currency to the session that produced it.</p>
+
+<p>The full distinction between these is set out in <a href="/blog/csms-vs-roaming-vs-settlement" class="text-primary underline hover:no-underline">CSMS vs Roaming vs Settlement</a>. What matters here is which of them you need to run yourself, and the answer for most organisations is none.</p>
+
+<h2>If running chargers is not your business, do not build a CSMS</h2>
+
+<p>The short version of an argument we have made at length elsewhere: building or licensing a charger management system when you do not operate chargers is close to the most expensive mistake available in this industry. The full case is in <a href="/blog/ev-charging-orchestration-platform" class="text-primary underline hover:no-underline">EV Charging Orchestration Platform</a>.</p>
+
+<p>What deserves restating is that today's technology has made this more true rather than less, which runs against the usual intuition that software gets easier over time.</p>
+
+<p>A charger management system in 2027 has to keep pace with a moving set of obligations that did not exist a few years ago. OCPP has moved from 1.6 to 2.0.1 and on to <a href="/blog/open-charge-alliance-ocpp-2-1" class="text-primary underline hover:no-underline">2.1</a>, while the certification programme covering 1.6 and 2.0.1 now runs through neutral third-party test laboratories and is a requirement for government funding in several countries and regions. Regulatory requirements have multiplied alongside it: ad-hoc access rules, card payment mandates, pricing transparency obligations, open real-time data in standardised formats, uptime reporting, and calibration law in markets where billing by the kilowatt-hour requires certified, driver-verifiable metering.</p>
+
+<p>None of that is static. All of it changes on legislative timetables rather than yours. A CSMS is not a system you build once and maintain lightly. It is a permanent compliance commitment in a field where the rules are being actively rewritten.</p>
+
+<p>For a <a href="/charge-point-operators" class="text-primary underline hover:no-underline">charge point operator</a>, carrying that is simply the cost of the business, and the sensible route is almost always buying rather than building, as set out in <a href="/blog/charging-management-software" class="text-primary underline hover:no-underline">Charging Management Software</a>. For anyone else, it is an enormous amount of machinery acquired to solve a problem they do not have.</p>
+
+<h2>So what do you actually need?</h2>
+
+<p>Here is the useful question, and the one that rarely gets asked directly. Strip away the assumption that a backend is something you operate, and ask what you genuinely require from charging as a business.</p>
+
+<p>For a platform offering charging to its users, or a <a href="/private-hosts" class="text-primary underline hover:no-underline">host earning from chargers at its sites</a>, the honest list is short. It divides into two things.</p>
+
+<h3>Information: what happened</h3>
+
+<ul>
+  <li><strong class="text-primary">Sessions.</strong> When, where, how long, how much energy.</li>
+  <li><strong class="text-primary">Spend.</strong> What it cost, broken down by whatever dimension matters to you: driver, vehicle, cohort, site, campaign, region, link.</li>
+  <li><strong class="text-primary">Location and operator.</strong> Which charger, run by whom.</li>
+  <li><strong class="text-primary">Trends over time</strong>, so you can see whether the thing is working.</li>
+</ul>
+
+<p>That is the entire information requirement for most participants. Not live charger status. Not fault alerts. Not firmware versions. Those belong to whoever owns the hardware.</p>
+
+<h3>Fiscal: the documents that prove it</h3>
+
+<ul>
+  <li><strong class="text-primary">Settlement statements.</strong> What you were paid or charged, itemised, matched to sessions.</li>
+  <li><strong class="text-primary">Invoices out</strong>, correctly formatted for the jurisdiction, with the right tax applied per fee type.</li>
+  <li><strong class="text-primary">Invoices in</strong>, where you need to provide or receive documentation as part of the commercial relationship.</li>
+  <li><strong class="text-primary">Tax records</strong> your finance team and auditor will accept without reconstruction.</li>
+  <li><strong class="text-primary">Downloadable, uploadable, exportable</strong>, so the documents go wherever your accounting actually lives.</li>
+</ul>
+
+<p>This half is the one people underestimate, and it is where the real work sits. Charging generates genuinely awkward paperwork: multi-party, multi-jurisdiction, with energy and service components sometimes taxed differently on the same invoice. The detail is in <a href="/blog/ev-charging-invoicing" class="text-primary underline hover:no-underline">EV Charging Invoicing</a>.</p>
+
+<p>Put those two lists together and you have the specification for the backend most organisations need. It is a reporting and documents system. There is nothing in it to operate.</p>
+
+<h2>The lightest viable backend</h2>
+
+<p>Framing it as a product requirement rather than a category makes the point sharper. The right backend for a non-operator should be judged on four things:</p>
+
+<p><strong class="text-primary">Completeness.</strong> Every session, every charge, every payment, visible and exportable. No gaps to chase.</p>
+
+<p><strong class="text-primary">Correctness.</strong> The documents are right first time, for the right jurisdiction, in the format the authorities and your accountant expect. You should not be fixing invoices.</p>
+
+<p><strong class="text-primary">Accessibility.</strong> Information and documents available when you want them, in formats that move into your existing systems. A backend you have to request things from is not a backend, it is a helpdesk.</p>
+
+<p><strong class="text-primary">Absence.</strong> The number of times per month anyone on your team has to open it should be close to zero, and every one of those times should be deliberate: a month-end close, an audit question, a performance review of a campaign.</p>
+
+<p>That last criterion is the one conventional thinking gets backwards. Software vendors measure engagement. For an EV charging backend in a business that does not operate chargers, low engagement is the product working. If your team is in there daily, something is wrong, because charging has become an operational burden rather than a feature.</p>
+
+<h2>How NetworkCore's backend works</h2>
+
+<p>Ours is built to that specification deliberately, and it is worth describing plainly because it is unusually unglamorous.</p>
+
+<p>It is informational and fiscal. You can see your sessions, energy, spend and location, broken down by the dimensions that matter to you. You can see settlement, itemised against the sessions that produced it. You can download your invoices and tax documents, and upload documents where the commercial relationship requires it. Everything is exportable so it goes into whatever system your finance team already uses.</p>
+
+<p>What it is not is a control system. There is no charger estate to monitor, because the operators monitor their own. There are no faults to triage, no firmware to push, no load to manage. If you are a <a href="/distribution-partners" class="text-primary underline hover:no-underline">Distribution Partner</a>, charging runs inside your own product and the backend is simply where the record of it lives. If you are a <a href="/charging-partners" class="text-primary underline hover:no-underline">Charging Partner</a>, you keep your own CPMS running your hardware exactly as you do today, and our backend is where the demand and the money show up.</p>
+
+<p>Most partners open it monthly, around their accounting close. That is the intended frequency. The broader argument for why a network layer should be something you barely touch is in <a href="/blog/ev-charging-network-software" class="text-primary underline hover:no-underline">EV Charging Network Software</a>.</p>
+
+<p>We are not trying to be your operational system. Somebody else already is, or nobody needs to be.</p>
+
+<h2>Which backend you need, by role</h2>
+
+<div class="overflow-x-auto my-8">
+  <table class="w-full border-collapse text-left text-sm md:text-base">
+    <thead>
+      <tr class="border-b border-border">
+        <th class="py-3 pr-4 font-semibold text-foreground">If you are</th>
+        <th class="py-3 pr-4 font-semibold text-foreground">Charger backend (CSMS)</th>
+        <th class="py-3 pr-4 font-semibold text-foreground">Network backend</th>
+        <th class="py-3 pr-4 font-semibold text-foreground">Financial backend</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr class="border-b border-border/50"><td class="py-3 pr-4 font-medium text-foreground">A charge point operator</td><td class="py-3 pr-4 text-foreground/80">Yes, buy it</td><td class="py-3 pr-4 text-foreground/80">Connect to it</td><td class="py-3 pr-4 text-foreground/80">Connect to it</td></tr>
+      <tr class="border-b border-border/50"><td class="py-3 pr-4 font-medium text-foreground">A private or fleet host</td><td class="py-3 pr-4 text-foreground/80">Usually via your provider</td><td class="py-3 pr-4 text-foreground/80">Connect to it</td><td class="py-3 pr-4 text-foreground/80">Connect to it</td></tr>
+      <tr class="border-b border-border/50"><td class="py-3 pr-4 font-medium text-foreground">A distribution partner</td><td class="py-3 pr-4 text-foreground/80">No</td><td class="py-3 pr-4 text-foreground/80">Connect to it</td><td class="py-3 pr-4 text-foreground/80">Connect to it</td></tr>
+      <tr class="border-b border-border/50"><td class="py-3 pr-4 font-medium text-foreground">A fleet using public charging</td><td class="py-3 pr-4 text-foreground/80">No</td><td class="py-3 pr-4 text-foreground/80">No</td><td class="py-3 pr-4 text-foreground/80">Connect to it</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<p>The pattern: almost nobody needs to build any of these. Operators buy the first and connect to the other two. Everybody else connects only. The build decision, where it genuinely applies, is covered in <a href="/blog/build-vs-buy-ev-charging-platform" class="text-primary underline hover:no-underline">Build vs Buy EV Charging Platform</a>.</p>
+
+<h2>The position</h2>
+
+<p>The word backend does a lot of damage in this industry because it imports an assumption. It suggests that participating in charging means acquiring a system and staffing it, which is true for charge point operators and false for nearly everyone else.</p>
+
+<p>If you run chargers, you need a charger management system, you should buy rather than build it, and you should expect it to be a permanent compliance commitment in a field whose rules keep moving.</p>
+
+<p>If you do not run chargers, what you need from an EV charging backend is far smaller than the word implies. You need to see what happened and to hold the documents that prove it. Sessions, spend, settlement, invoices, tax records. Complete, correct, exportable, and almost never opened.</p>
+
+<p><strong class="text-primary">Build nothing. Connect once. Check it at month end.</strong></p>
+
+<p>Reach the team at <a href="/#contact" class="text-primary underline hover:no-underline">networkcore.org</a> to see what your reporting and documents would actually look like.</p>
+
+<p><a href="/#contact" class="text-primary underline hover:no-underline">Talk to our team →</a> · <a href="/how-it-works" class="text-primary underline hover:no-underline">See how it works →</a> · <a href="/products/network-access" class="text-primary underline hover:no-underline">Network Access →</a></p>
+`,
+    featuredImage: "/images/blog/ev-charging-backend.jpg",
+    category: "Strategy",
+    author: "NetworkCore Team",
+    publishedAt: "2026-12-08",
+    published: true,
+    metaTitle: "EV Charging Backend: What You Actually Need | NetworkCore",
+    metaDescription: "Three different systems get called an EV charging backend. Only charge point operators need the one that runs chargers. Everyone else needs reporting and documents: sessions, spend, settlement, invoices and tax records.",
+    tags: ["EV Charging Backend", "Strategy", "CSMS", "Settlement", "Invoicing", "Distribution Partners"]
+  },
+  {
     slug: "ev-charging-future-trends-2027",
     title: "EV Charging Future Trends 2027: The Year the Industry Stops Building and Starts Operating",
     excerpt: "Growth is assured; the hard part is what comes after it. Six structural shifts take EV charging from a deployment phase into an operating one, and the binding constraint on all of them is the same: getting drivers to the chargers that already exist.",
