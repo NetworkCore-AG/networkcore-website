@@ -78,7 +78,7 @@ const SecurityCompliance = () => {
                 <span className="text-foreground font-medium">Regulatory Layer.</span> The regulated operating entity provides the legal permission to operate wallets, safeguard funds, and execute regulated payment flows. Across LATAM, NetworkCore operates through licensed BaaS partner structures today. Mexico is the first market where NetworkCore is pursuing a direct regulated node via the IFPE authorisation. Additional regulated entities will be added as transaction volume and corridor density justify them.
               </p>
               <p>
-                <span className="text-foreground font-medium">NetworkCore System.</span> NetworkCore operates the proprietary financial logic of the network: clearing ledger, reconciliation engine, pricing logic, revenue allocation, settlement orchestration, FX logic, invoicing, and audit reporting.
+                <span className="text-foreground font-medium">NetworkCore System.</span> NetworkCore operates the proprietary financial logic of the network: clearing ledger, reconciliation engine, pricing logic, fund allocation, settlement orchestration, FX logic, invoicing, and audit reporting.
               </p>
               <p>
                 <span className="text-foreground font-medium">Payment Access Layer.</span> Payment service providers and acquiring partners handle payment acceptance, including card acquiring and local payment methods. These providers capture the driver payment and interface with the NetworkCore settlement stack.
@@ -129,13 +129,13 @@ const SecurityCompliance = () => {
                 All client funds are held in safeguarded accounts at partner banks under the applicable regulated entity. They are legally ring-fenced from NetworkCore's operating capital, bankruptcy-remote, and not available for investment or lending.
               </p>
               <p>
-                Safeguarded balances typically remain in the clearing system for one to two business days before settlement execution. Total safeguarded funds are reconciled continuously against participant wallet balances. The two figures must match at all times, by construction.
+                Safeguarded balances are held until the next payout run. Runs are initiated daily at 06:00 CST; balances below the payout threshold roll forward into the following run. Once a run is initiated, domestic Mexican transfers clear over SPEI in seconds, with SEPA and SWIFT on their own rail timetables. The variable is which run a balance qualifies for, not the speed of the transfer. Total safeguarded funds are reconciled continuously against participant wallet balances. The two figures must match at all times, by construction.
               </p>
             </Section>
 
             <Section title="Security & Data Protection">
               <p>
-                <span className="text-foreground font-medium">PCI-DSS compliance via gateway tokenisation.</span> NetworkCore does not store cardholder data. Payment Account Numbers are tokenised at the payment service provider layer using network vaults. The NetworkCore platform handles transaction references, not card data.
+                <span className="text-foreground font-medium">PCI-DSS scope reduction by design.</span> NetworkCore never receives or stores cardholder data. Payment Account Numbers are tokenised at the payment service provider layer using network vaults, so the NetworkCore platform handles transaction references rather than card data and stays outside PCI-DSS scope. Card data obligations sit with the acquiring and gateway partners, who hold their own attestations.
               </p>
               <p>
                 <span className="text-foreground font-medium">Encryption at rest and in transit.</span> All sensitive data is encrypted with industry-standard algorithms across the full stack.
@@ -147,10 +147,10 @@ const SecurityCompliance = () => {
                 <span className="text-foreground font-medium">Immutable audit trails.</span> Every ledger entry is append-only and cryptographically secured. Retroactive modification of settled records is not possible by design.
               </p>
               <p>
-                <span className="text-foreground font-medium">GDPR-compliant data architecture.</span> Personal data is processed under the General Data Protection Regulation across the platform, regardless of participant jurisdiction.
+                <span className="text-foreground font-medium">GDPR and FADP data architecture.</span> Personal data is processed under the EU General Data Protection Regulation and the Swiss Federal Act on Data Protection across the platform, regardless of participant jurisdiction, and under local data protection law in each market we operate. NetworkCore acts as data processor unless otherwise agreed. Confirmed personal data breaches are notified within 72 hours of confirmation.
               </p>
               <p>
-                <span className="text-foreground font-medium">ISO 27001 and SOC 2.</span> Both certifications are on the active compliance roadmap and will be pursued as the platform scales.
+                <span className="text-foreground font-medium">ISO 27001 and SOC 2.</span> NetworkCore is not certified under either standard today. Both are on the compliance roadmap. In the meantime the controls above operate under contractual commitment rather than third-party attestation, and the underlying evidence is available to counterparties under non-disclosure.
               </p>
             </Section>
 
@@ -183,6 +183,24 @@ const SecurityCompliance = () => {
               </p>
               <p>
                 <span className="text-foreground font-medium">Pre-funded clearing model.</span> All session revenue allocations occur only after confirmed payment capture from the payment service provider. NetworkCore carries no unsecured credit exposure to participants.
+              </p>
+            </Section>
+
+            <Section title="Availability & Service Levels">
+              <p>
+                NetworkCore targets <span className="text-foreground font-medium">99.90% monthly availability</span> for its Core Transaction APIs, measured at NetworkCore&rsquo;s system boundary. Availability excludes scheduled maintenance notified in advance, partner-caused incidents, third-party service failures, and force majeure. Where monthly availability falls below target, service credits apply against platform fees on a published scale.
+              </p>
+              <p>
+                <span className="text-foreground font-medium">Incident response is tiered by severity.</span> Critical incidents carry a 30-minute response target with hourly updates until resolution, and a root cause analysis follows every one. Lower severities carry correspondingly longer targets, all within business hours in CET.
+              </p>
+              <p>
+                <span className="text-foreground font-medium">Breaking API changes carry a minimum of 90 days&rsquo; notice</span>, and deprecated functionality remains supported for six months following that notice. Emergency changes are reserved for security and system integrity.
+              </p>
+              <p>
+                <span className="text-foreground font-medium">Continuity.</span> The platform runs multi-zone with a recovery point objective of 15 minutes and a recovery time objective of four hours, with tested restoration procedures and periodic disaster recovery exercises.
+              </p>
+              <p>
+                Current and historical component status is published at <a href="https://status.networkcore.org/" target="_blank" rel="noopener noreferrer" className="text-primary underline hover:no-underline">status.networkcore.org</a>. The full service level terms, including measurement method, exclusions and the service credit scale, are published at <a href="https://developers.networkcore.org/service-levels.html" target="_blank" rel="noopener noreferrer" className="text-primary underline hover:no-underline">developers.networkcore.org</a> and form part of the commercial agreement.
               </p>
             </Section>
 
