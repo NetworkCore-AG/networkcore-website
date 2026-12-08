@@ -188,7 +188,7 @@ const SecurityCompliance = () => {
 
             <Section title="Availability & Service Levels">
               <p>
-                NetworkCore targets <span className="text-foreground font-medium">99.90% monthly availability</span> for its Core Transaction APIs, measured at NetworkCore&rsquo;s system boundary. This is an operational target rather than a guarantee, and service credits are the sole remedy for unavailability. Availability excludes scheduled maintenance notified in advance, partner-caused incidents, third-party service failures including banking and SPEI networks, and force majeure. Where monthly availability falls below target, credits apply on a published scale against net fees paid for the affected services.
+                NetworkCore targets <span className="text-foreground font-medium">99.90% monthly availability</span> for its Core Transaction APIs, measured at NetworkCore&rsquo;s system boundary. This is an operational target rather than a guarantee, and service credits, set out in the commercial agreement, are the sole remedy for unavailability. Availability excludes scheduled maintenance notified in advance, partner-caused incidents, third-party service failures including banking and SPEI networks, and force majeure.
               </p>
               <p>
                 <span className="text-foreground font-medium">Incident response is tiered by severity.</span> Critical incidents carry a 30-minute response target with hourly updates until resolution, and a root cause analysis follows every one. Lower severities carry correspondingly longer targets. Second-line support runs on business days, 09:00 to 18:00 Mexico City time.
@@ -200,7 +200,7 @@ const SecurityCompliance = () => {
                 <span className="text-foreground font-medium">Continuity.</span> The platform runs multi-zone with a recovery point objective of 15 minutes and a recovery time objective of four hours, with tested restoration procedures and periodic disaster recovery exercises.
               </p>
               <p>
-                Current and historical component status is published at <a href="https://status.networkcore.org/" target="_blank" rel="noopener noreferrer" className="text-primary underline hover:no-underline">status.networkcore.org</a>. The full service level terms, including measurement method, exclusions and the service credit scale, are published at <a href="https://developers.networkcore.org/service-levels.html" target="_blank" rel="noopener noreferrer" className="text-primary underline hover:no-underline">developers.networkcore.org</a> and form part of the commercial agreement.
+                Current and historical component status is published at <a href="https://status.networkcore.org/" target="_blank" rel="noopener noreferrer" className="text-primary underline hover:no-underline">status.networkcore.org</a>. The full service level terms, including measurement method, exclusions, support severities and API change commitments, are published at <a href="https://developers.networkcore.org/service-levels.html" target="_blank" rel="noopener noreferrer" className="text-primary underline hover:no-underline">developers.networkcore.org</a> and form part of the commercial agreement.
               </p>
             </Section>
 
