@@ -62,6 +62,13 @@ const products = [
     text: "The way in for anyone who runs chargers. You keep the chargers and the pricing. We bring the drivers, settle the money and carry the paperwork.",
   },
   {
+    identity: "identity-direct",
+    band: "Charging & Distribution Partners",
+    title: "Charging Links",
+    href: "/products/charging-links",
+    text: "Charging in a link. No app for the driver to download and no account to create. A way to open your chargers to drivers no app was ever going to reach, from a QR code, a message or a booking confirmation.",
+  },
+  {
     identity: "identity-pack",
     band: "Charging & Distribution Partners",
     title: "Charge Pack",
