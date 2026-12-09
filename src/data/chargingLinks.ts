@@ -5,7 +5,7 @@ export const chargingLinksProduct = {
   label: "Charging Links",
   description: "Charging in a link. No app to build, no integration, no account for the driver. Send a link, and your drivers charge.",
   image: "/images/nav/nav-product-vira-direct.png",
-  theme: "direct" as const,
+  theme: "both" as const,
   audience: "Distribution Partner",
   pricing: "public" as const,
 };

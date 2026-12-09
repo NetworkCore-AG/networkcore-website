@@ -28,7 +28,7 @@ const Footer = () => {
   const productItems: { href?: string | null; label?: string; theme?: 'cp' | 'dp' | 'pack' | 'direct' | 'both'; badge?: string; divider?: boolean }[] = [
     { href: '/products/network-access', label: 'Network Access', theme: 'cp' },
     { href: '/products/just-charge', label: 'Just Charge', theme: 'dp' },
-    { ...chargingLinksProduct, theme: 'dp' },
+    { ...chargingLinksProduct },
     { href: '/products/charge-pack', label: 'Charge Pack', theme: 'both' },
     { divider: true },
     { href: '/charging-partners', label: 'Charging Partners', theme: 'cp' },
