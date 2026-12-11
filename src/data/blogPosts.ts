@@ -63,6 +63,172 @@ export const calculateReadingTime = (content: string): number => {
 // Add your blog posts here - newest first
 export const blogPosts: BlogPost[] = [
   {
+    slug: "ev-charging-for-fintechs",
+    title: "EV Charging for Fintechs: The Next Adjacency, After Spending and Movement",
+    excerpt: "Interchange monetised spending. FX monetised movement. EV charging monetises electrified mobility, and it is the rare adjacency that is payment-native, high-frequency and non-discretionary. Why it fits a fintech, what it earns, and the higher bar a financial brand has to clear.",
+    content: `
+<p>The conclusion first: <strong class="text-primary">EV charging for fintechs</strong> is the clearest adjacency available to financial platforms today, and it follows a pattern the industry already knows well. Interchange monetised spending. FX monetised movement. Charging monetises electrified mobility, and it does so through a transaction that is payment-native, high-frequency, recurring and effectively non-discretionary.</p>
+
+<p>A driver who has gone electric will charge several times a week for as long as they own the vehicle, and every one of those events is a payment looking for a home. For a fintech, that is not a new product line requiring a new business. It is a transaction category sitting inside an existing user base, reachable through a single integration, earning on activity those users already perform. The catch, and it is a real one, is that financial brands are held to a higher standard on the parts that go wrong, which makes the choice of infrastructure beneath the feature more consequential than the decision to offer it.</p>
+
+<h2>The adjacency pattern</h2>
+
+<p>Fintech growth has rarely come from inventing new behaviours. It has come from positioning inside behaviours that already exist and monetising the transaction.</p>
+
+<p><strong class="text-primary">Interchange monetised spending.</strong> Card issuers did not persuade anyone to spend. They placed themselves inside purchases people were already making and took a share of each one. The volume was already there.</p>
+
+<p><strong class="text-primary">FX monetised movement.</strong> Cross-border platforms did not create international payments. They took an existing, frequent, badly-served transaction and made it cheaper and clearer, earning on the spread.</p>
+
+<p>In both cases the pattern is identical: find a high-frequency transaction, embed into it, earn per event, and let the user's existing behaviour supply the volume. The product that wins is rarely the one that invented something. It is the one that sat closest to a transaction people were going to make anyway.</p>
+
+<p>EV charging for fintechs is the same pattern applied to electrified mobility, and it arrives at an unusually favourable moment. The behaviour is new enough to be badly served, large enough to matter, and growing fast enough that early positioning compounds. Fuel was never addressable this way, because fuel is a cash-or-card transaction at a forecourt with no digital layer to embed into. Charging is digital from end to end: a session is initiated, metered, priced and settled through software. It is a payment with an energy delivery attached, which is precisely why it belongs to financial platforms more naturally than to anyone else.</p>
+
+<h2>Why charging fits a fintech specifically</h2>
+
+<p>Four properties make this adjacency unusually well matched to a financial platform rather than merely available to one.</p>
+
+<p><strong class="text-primary">It is payment-native.</strong> A charging session is, structurally, a card-not-present transaction with authorisation, capture, settlement, tax treatment, refunds and disputes. Every one of those is a discipline a fintech already runs. For most businesses, adding charging means learning payments. For a fintech, the payments part is the part they already understand, which inverts the usual difficulty of the adjacency.</p>
+
+<p><strong class="text-primary">It is high-frequency and recurring.</strong> A driver without reliable home charging will use public charging several times a week. Unlike most features a fintech can add, this one generates repeated transactions indefinitely, from the same user, without further acquisition cost. Frequency is what turns a feature into a revenue line.</p>
+
+<p><strong class="text-primary">It is non-discretionary.</strong> A driver cannot decide to skip charging the way they can skip a subscription or defer a purchase. The vehicle requires energy. Demand is inelastic in a way almost nothing else in a fintech's product surface is, which makes the revenue unusually predictable.</p>
+
+<p><strong class="text-primary">The demographics overlap almost perfectly.</strong> EV adopters skew toward exactly the segment digital financial platforms compete hardest for: higher income, urban and suburban, digitally confident, early adopting, and comfortable managing money in an app. A fintech adding charging is not reaching into an unfamiliar population. It is serving the customers it already has, at a moment in their week it currently has no presence in.</p>
+
+<h2>What the fintech actually gets</h2>
+
+<p>Three things, in descending order of how often they are discussed and ascending order of how much they matter over time.</p>
+
+<h3>Revenue per session</h3>
+
+<p>The obvious one. Every charging session a user completes inside the platform generates a share of the transaction. It is recurring, it scales with the user base rather than with headcount, and it requires no ongoing effort once live. The structure, and the two ways a partner can buy, are set out on our <a href="/pricing" class="text-primary underline hover:no-underline">pricing page</a>.</p>
+
+<p>What makes this different from most feature revenue is its shape. It is not a one-off conversion or a subscription that churns. It is a per-event share of a behaviour that repeats weekly, which is the same shape as interchange and the reason interchange built an industry.</p>
+
+<h3>Retention and engagement</h3>
+
+<p>Less obvious and probably more valuable. Charging is one of the stickiest features a consumer platform can add, because it is high-frequency, habitual and tied to a physical need. A user who charges through your app three times a week opens your app three times a week for a reason that has nothing to do with checking a balance.</p>
+
+<p>In a category where engagement is the scarce resource and most features are opened once and forgotten, a weekly habitual use case is rare. The retention argument is set out in <a href="/blog/customer-retention-ev-drivers" class="text-primary underline hover:no-underline">Customer Retention EV Drivers</a>.</p>
+
+<h3>Data and insight</h3>
+
+<p>Charging generates a clean behavioural signal that is otherwise hard to acquire: where a customer travels, how often, what they spend on energy, whether they have home charging, and what kind of vehicle they drive. Within whatever your privacy framework permits, that is meaningful insight into a valuable segment, and it arrives as a by-product rather than as a separate data acquisition exercise.</p>
+
+<h2>The higher bar a financial brand has to clear</h2>
+
+<p>Here is the part that gets least attention and deserves the most, because it is where fintech deployments actually succeed or fail.</p>
+
+<p>A financial platform is in the trust business. Its entire proposition rests on the user believing that money handled by this brand is handled correctly. That makes the ordinary failure modes of public charging considerably more dangerous for a fintech than for a mobility app or a retailer.</p>
+
+<p>Consider what routinely goes wrong in public charging:</p>
+
+<ul>
+  <li><strong class="text-primary">Failed sessions.</strong> A driver is charged for energy they did not receive. In charging generally this is an annoyance. Inside a banking app it is a bank taking money for nothing, which is a different accusation entirely.</li>
+  <li><strong class="text-primary">Pre-authorisation holds.</strong> Charging commonly places a hold on a card, frequently far larger than the eventual charge, released days later by the issuing bank. A user seeing a large unexplained hold inside their own financial app will assume their bank has done it to them.</li>
+  <li><strong class="text-primary">Unrecognisable statement descriptors.</strong> A charge the user cannot identify two weeks later is a support ticket in most products. In a financial product it is a suspected fraudulent transaction, and it triggers the dispute machinery.</li>
+  <li><strong class="text-primary">Price mismatches.</strong> If the price shown differs from the amount billed, the user does not blame the charge point operator they have never heard of. They blame the brand on the screen.</li>
+  <li><strong class="text-primary">Slow or messy refunds.</strong> A fintech that takes three weeks to return money for a session that failed has damaged the one thing it cannot afford to damage.</li>
+</ul>
+
+<p>None of this is hypothetical. Roughly one in five first charging attempts across the industry fails, and the gap between reported charger uptime and actual charging success is wide and well documented. The anatomy is in <a href="/blog/driver-onboarding-ev-charging" class="text-primary underline hover:no-underline">Driver Onboarding EV Charging</a>.</p>
+
+<p>The conclusion for a fintech is uncomfortable but clear. You cannot offer charging casually. The feature is easy to launch and the failure modes land directly on your core brand promise. Which means the infrastructure beneath it is not a procurement detail. It is the thing that determines whether charging strengthens your trust position or erodes it.</p>
+
+<p>The questions worth putting to any provider before you integrate:</p>
+
+<ul>
+  <li>Does the price the user sees match the amount billed, always?</li>
+  <li>Is a hold placed on the user's funds, and how large, and when is it released?</li>
+  <li>What does the statement descriptor say?</li>
+  <li>When a session fails, how fast does the user get their money back, and who initiates it?</li>
+  <li>Who is merchant of record, and who carries the chargeback?</li>
+  <li>Who handles tax and invoicing, and in which jurisdictions?</li>
+  <li>What happens to a disputed session, and who assembles the evidence?</li>
+</ul>
+
+<p>A provider that answers these crisply is one you can put in front of your users. A provider that does not is a liability wearing your logo.</p>
+
+<h2>What it takes to deploy</h2>
+
+<p>The deployment question is where most of the perceived difficulty sits, and most of it is imagined.</p>
+
+<p>A fintech offering EV charging for fintechs does not build a charging business. It does not own chargers, negotiate with operators, manage hardware, handle energy procurement, or operate a charging network. What it does is connect once to a layer that already has all of that, and surface charging inside its own product under its own brand.</p>
+
+<p>What sits on the fintech's side:</p>
+
+<ul>
+  <li><strong class="text-primary">The interface.</strong> Charging appears inside your app, designed by you, consistent with your product.</li>
+  <li><strong class="text-primary">The user relationship.</strong> They remain your customer throughout.</li>
+  <li><strong class="text-primary">The commercial decisions.</strong> How you present it, who gets it, how you position it.</li>
+</ul>
+
+<p>What sits beneath, handled by the infrastructure:</p>
+
+<ul>
+  <li>Access to the charging networks themselves</li>
+  <li>Session orchestration and control</li>
+  <li>Payment capture and the integrity of the price</li>
+  <li>Settlement to the operators who supplied the energy</li>
+  <li>Tax treatment per jurisdiction and compliant invoicing</li>
+  <li>Fraud monitoring, chargebacks and disputes</li>
+</ul>
+
+<p>That division is the whole proposition. The fintech contributes the users and the surface. The infrastructure contributes everything that would otherwise require becoming a charging company. The integration models are set out in <a href="/blog/ev-charging-api-for-apps" class="text-primary underline hover:no-underline">EV Charging API for Apps</a> and the broader pattern in <a href="/blog/embedded-mobility-services" class="text-primary underline hover:no-underline">Embedded Mobility Services</a>.</p>
+
+<p>For a fintech specifically, this maps onto what NetworkCore offers through <a href="/distribution-partners/ev-charging-for-financial-platforms" class="text-primary underline hover:no-underline">EV charging for financial platforms</a>, which is the deployment route built for banks, wallets and payment businesses.</p>
+
+<h2>Where it sits in the P&amp;L</h2>
+
+<p>Worth being realistic, because overclaiming here is how these projects lose internal support.</p>
+
+<p>Charging will not rival interchange for a fintech with a large card base. It is a per-session share of a transaction that happens several times a week for the subset of your users who drive electric, which today is a minority of any general population, though a fast-growing one.</p>
+
+<p>What makes it worth doing anyway is the combination of four characteristics that few other additions share:</p>
+
+<ul>
+  <li><strong class="text-primary">Near-zero marginal cost.</strong> Once integrated, each additional session costs you nothing to serve.</li>
+  <li><strong class="text-primary">No acquisition cost.</strong> The users are already yours.</li>
+  <li><strong class="text-primary">Growth without effort.</strong> The revenue grows as EV adoption grows, with no further work from you.</li>
+  <li><strong class="text-primary">Compounding engagement.</strong> The retention effect strengthens as the habit forms.</li>
+</ul>
+
+<p>The right internal framing is not "charging will be a major revenue line next year." It is "charging is a cheap option on a category that is growing quickly, which also makes our product stickier for a segment we value." Platforms that added interchange-adjacent features early did not do so because the first year's revenue was material. They did it because positioning inside a growing transaction category compounds, and because being late to an adjacency is expensive.</p>
+
+<h2>Who this works for</h2>
+
+<p>Not every financial platform is equally suited. The fit is strongest where three conditions hold:</p>
+
+<p><strong class="text-primary">You have drivers.</strong> Obvious but worth checking. Platforms with a consumer base in markets with meaningful EV adoption, or a business banking base serving fleets and company cars, have the volume. Platforms serving populations that largely do not drive do not.</p>
+
+<p><strong class="text-primary">You already handle money well.</strong> Fintechs with mature payments operations, clean statement handling and functioning dispute processes can absorb charging cleanly. Those still fixing their core payments experience should fix that first.</p>
+
+<p><strong class="text-primary">Engagement matters to you.</strong> If your product suffers from low open rates and weak habit formation, a weekly non-discretionary use case is worth more to you than the revenue alone suggests.</p>
+
+<p>The segments where this lands hardest are neobanks and digital banks, whose users skew toward the EV demographic and who compete directly on engagement; wallets and super apps, where charging extends an existing transaction surface; and business banking and expense platforms, where fleet and company-car charging generates consolidated spend that needs managing anyway.</p>
+
+<h2>The position</h2>
+
+<p>EV charging for fintechs is the next entry in a pattern financial platforms have run successfully twice already. Interchange monetised spending. FX monetised movement. Charging monetises electrified mobility, and it does it through a transaction that is payment-native, weekly, non-discretionary, and concentrated in exactly the demographic fintechs compete for.</p>
+
+<p>The opportunity is real and the deployment is light. One integration, your brand on the surface, none of the charging business underneath.</p>
+
+<p>The discipline required is in the details that go wrong. A failed session, an unexplained hold, an unrecognisable descriptor or a slow refund costs a mobility app a complaint and costs a financial brand something far more expensive. Choose the infrastructure accordingly, interrogate the failure modes before you integrate, and the feature strengthens the trust position it could otherwise undermine.</p>
+
+<p>See how it works for banks, wallets and payment platforms at <a href="/distribution-partners/ev-charging-for-financial-platforms" class="text-primary underline hover:no-underline">EV charging for financial platforms</a>.</p>
+
+<p><a href="/#contact" class="text-primary underline hover:no-underline">Talk to our team →</a> · <a href="/distribution-partners/ev-charging-for-financial-platforms" class="text-primary underline hover:no-underline">EV charging for financial platforms →</a> · <a href="/how-it-works" class="text-primary underline hover:no-underline">See how it works →</a></p>
+`,
+    featuredImage: "/images/blog/ev-charging-for-fintechs.jpg",
+    category: "Fintech",
+    author: "NetworkCore Team",
+    publishedAt: "2026-12-11",
+    published: true,
+    metaTitle: "EV Charging for Fintechs | NetworkCore",
+    metaDescription: "Why EV charging is the next adjacency for banks, wallets and payment platforms: payment-native, high-frequency and non-discretionary. What it earns, what it takes to deploy, and the failure modes a financial brand cannot afford.",
+    tags: ["EV Charging for Fintechs", "Fintech", "Embedded Finance", "Distribution Partners", "Financial Platforms"]
+  },
+  {
     slug: "ev-charging-backend",
     title: "EV Charging Backend: What You Actually Need, and Why It Is Lighter Than You Think",
     excerpt: "The word backend implies a control system you staff and sit in. That describes exactly one kind of business. For everyone else the backend you need is informational and fiscal: see what happened, hold the documents that prove it, and almost never open it.",
@@ -4824,7 +4990,7 @@ export const blogPosts: BlogPost[] = [
 
 <p>The revenue logic of <strong class="text-primary">EV charging for neobanks</strong> is straightforward and compelling, and it fits neatly into how digital banks already think about monetising their user relationships.</p>
 
-<p>Neobanks have spent years searching for revenue beyond interchange and subscription fees — durable, recurring income streams that deepen rather than strain the customer relationship. Charging is precisely that. On public price, access is free and the driver pays the operator's exact tariff. On wholesale, the bank buys at the operator's rate, sets its own driver price, and keeps the margin. Because EV drivers charge several times a week, every week, this is not a one-off transaction fee but a recurring line that compounds with the number of EV-driving users and the frequency with which they charge. The broader treatment of how charging fits a fintech's monetisation strategy is set out in <a href="/blog/new-revenue-streams-for-fintechs" class="text-primary underline hover:no-underline">New Revenue Streams for Fintechs</a>.</p>
+<p>Neobanks have spent years searching for revenue beyond interchange and subscription fees — durable, recurring income streams that deepen rather than strain the customer relationship. Charging is precisely that. On public price, access is free and the driver pays the operator's exact tariff. On wholesale, the bank buys at the operator's rate, sets its own driver price, and keeps the margin. Because EV drivers charge several times a week, every week, this is not a one-off transaction fee but a recurring line that compounds with the number of EV-driving users and the frequency with which they charge. The broader treatment of how charging fits a fintech's monetisation strategy is set out in <a href="/blog/ev-charging-for-fintechs" class="text-primary underline hover:no-underline">New Revenue Streams for Fintechs</a>.</p>
 
 <p>The economics are especially attractive for a neobank because the cost of adding charging is minimal. There is no infrastructure to build, no chargers to own, no operations team to staff. The bank integrates once and sells into activity that was always going to happen. <strong class="text-primary">EV charging for neobanks</strong> is close to pure-margin recurring revenue on wholesale, earned on a behaviour the bank's users already perform, captured through an integration the bank builds once. For a sector under constant pressure to find revenue that does not come at the customer's expense, charging is a rare case where the revenue and the customer benefit point in the same direction.</p>
 
@@ -4836,7 +5002,7 @@ export const blogPosts: BlogPost[] = [
 
 <p>Consider the alternative a neobank's EV-driving user faces today. To charge, they juggle separate charging apps, often several of them to cover the networks they use, each with its own account, its own stored card, its own payment flow. Charging is one of the more fragmented, friction-heavy experiences in their week, precisely because it sits outside the clean payment relationships they have elsewhere. <strong class="text-primary">EV charging for neobanks</strong> removes that friction by folding charging into the payment relationship the user already trusts most — their bank.</p>
 
-<p>When charging lives inside the neobank app, the user charges through the card and account they already have, sees the charging spend alongside the rest of their spending, and manages it all in one place they already trust for money. There is no separate charging app to download, no new payment method to set up, no fragmented experience. The bank's user gets consolidated charging access at the transparent public price, inside the financial app they open every day. This is a materially better experience than the status quo, and it is the kind of convenience that makes users more loyal to the bank providing it. The strategic frame for how charging embeds into a financial product is set out in <a href="/blog/embedded-services-for-fintechs" class="text-primary underline hover:no-underline">Embedded Services for Fintechs</a>.</p>
+<p>When charging lives inside the neobank app, the user charges through the card and account they already have, sees the charging spend alongside the rest of their spending, and manages it all in one place they already trust for money. There is no separate charging app to download, no new payment method to set up, no fragmented experience. The bank's user gets consolidated charging access at the transparent public price, inside the financial app they open every day. This is a materially better experience than the status quo, and it is the kind of convenience that makes users more loyal to the bank providing it. The strategic frame for how charging embeds into a financial product is set out in <a href="/blog/ev-charging-for-fintechs" class="text-primary underline hover:no-underline">Embedded Services for Fintechs</a>.</p>
 
 <p>The convenience also deepens the bank's relationship with the user's financial life. Charging spend becomes visible, categorised, and manageable within the banking app, giving the user better insight into a growing category of their expenditure and giving the bank a richer, more complete picture of the user's financial behaviour. <strong class="text-primary">EV charging for neobanks</strong> turns charging from an off-platform expense the bank never sees into an on-platform one it helps the user manage.</p>
 
@@ -4875,7 +5041,7 @@ export const blogPosts: BlogPost[] = [
     author: "NetworkCore Team",
     publishedAt: "2026-07-13",
     updatedAt: "2026-11-03",
-    published: true,
+    published: false,
     metaTitle: "EV Charging for Neobanks: A Native Feature for Digital Banks | NetworkCore",
     metaDescription: "EV charging for neobanks turns a driver's most frequent recurring expense into a native banking feature. Free access on public price, your own margin on wholesale.",
     tags: ["EV Charging for Neobanks", "Neobanks", "Fintech", "EV Charging", "Distribution Partners"]
@@ -8126,7 +8292,7 @@ export const blogPosts: BlogPost[] = [
 
       <p>The integration paths are flexible. Platforms with strong UX preferences can build their own charging interface on the API. Platforms that want to ship faster can use NetworkCore's drop-in iframe. The financial flow can stay inside the platform's existing PSP and ecosystem or run autonomously on NetworkCore's infrastructure — the platform picks the configuration that fits its operational reality.</p>
 
-      <p>The companion guides worth pairing with this post: <a href="/blog/ev-charging-as-a-revenue-stream" class="text-primary underline hover:no-underline">EV Charging as a Revenue Stream</a> covers the underlying economics in more depth; <a href="/blog/transaction-based-revenue-models" class="text-primary underline hover:no-underline">Transaction-Based Revenue Models</a> explains the broader category of usage-based revenue layers; <a href="/blog/new-revenue-streams-for-fintechs" class="text-primary underline hover:no-underline">New Revenue Streams for Fintechs</a> addresses the specific case of financial platforms; and <a href="/blog/how-to-offer-ev-charging-in-an-app" class="text-primary underline hover:no-underline">How to Offer EV Charging in an App</a> is the operational guide for shipping the integration.</p>
+      <p>The companion guides worth pairing with this post: <a href="/blog/ev-charging-as-a-revenue-stream" class="text-primary underline hover:no-underline">EV Charging as a Revenue Stream</a> covers the underlying economics in more depth; <a href="/blog/transaction-based-revenue-models" class="text-primary underline hover:no-underline">Transaction-Based Revenue Models</a> explains the broader category of usage-based revenue layers; <a href="/blog/ev-charging-for-fintechs" class="text-primary underline hover:no-underline">New Revenue Streams for Fintechs</a> addresses the specific case of financial platforms; and <a href="/blog/how-to-offer-ev-charging-in-an-app" class="text-primary underline hover:no-underline">How to Offer EV Charging in an App</a> is the operational guide for shipping the integration.</p>
 
       <p>For platforms looking to <strong class="text-primary">add new revenue streams</strong> that are structurally clean, completely passive, transparent in mechanics, and proportional to the user base they already hold, EV charging through NetworkCore is the most efficient available position in mobility right now. The transactions are happening. The integration takes weeks. The revenue layer runs.</p>
 
@@ -8324,7 +8490,7 @@ export const blogPosts: BlogPost[] = [
 
       <p>NetworkCore is the platform that makes <strong class="text-primary">EV charging for insurance companies</strong> a deployable, passive, strategically meaningful integration rather than a multi-year build-versus-buy debate. The financial and commercial infrastructure that connects the insurer's policyholder base to every public charging network in the markets the insurer operates in. The settlement layer that absorbs the operational, regulatory, and financial complexity the insurer should not be acquiring. The data layer that delivers structured behavioural insight to the insurer's analytics functions. The integration paths — API or iframe, internal PSP or autonomous — that let the insurer choose the deployment model that fits its existing operating environment. And the commercial alignment that gives the insurer free access on public price, or a margin it sets itself on wholesale, with no infrastructure on its side.</p>
 
-      <p>The product extension category for motor insurance over the next decade is going to be defined by how well the industry integrates services that are part of the EV ownership experience. <strong class="text-primary">EV charging for insurance companies</strong> is the most central of those services and the most easily deployed today. The companion reading worth pairing with this post: <a href="/blog/ev-charging-for-fleets" class="text-primary underline hover:no-underline">EV Charging for Fleets</a> explains the access-not-infrastructure framing that this post extends to insurers; <a href="/blog/ev-charging-as-a-service-platform" class="text-primary underline hover:no-underline">EV Charging as a Service Platform</a> defines the broader category this offering sits inside; <a href="/blog/embedded-mobility-services-for-fintechs" class="text-primary underline hover:no-underline">Embedded Mobility Services for Fintechs</a> covers the related model for adjacent financial services platforms; and <a href="/blog/how-to-offer-ev-charging-in-an-app" class="text-primary underline hover:no-underline">How to Offer EV Charging in an App</a> is the operational guide for shipping the integration.</p>
+      <p>The product extension category for motor insurance over the next decade is going to be defined by how well the industry integrates services that are part of the EV ownership experience. <strong class="text-primary">EV charging for insurance companies</strong> is the most central of those services and the most easily deployed today. The companion reading worth pairing with this post: <a href="/blog/ev-charging-for-fleets" class="text-primary underline hover:no-underline">EV Charging for Fleets</a> explains the access-not-infrastructure framing that this post extends to insurers; <a href="/blog/ev-charging-as-a-service-platform" class="text-primary underline hover:no-underline">EV Charging as a Service Platform</a> defines the broader category this offering sits inside; <a href="/blog/ev-charging-for-fintechs" class="text-primary underline hover:no-underline">Embedded Mobility Services for Fintechs</a> covers the related model for adjacent financial services platforms; and <a href="/blog/how-to-offer-ev-charging-in-an-app" class="text-primary underline hover:no-underline">How to Offer EV Charging in an App</a> is the operational guide for shipping the integration.</p>
 
       <h2>The decision worth making</h2>
 
@@ -8712,7 +8878,7 @@ export const blogPosts: BlogPost[] = [
 
       <p>A platform with EV-driving users — and there are a lot of them, across categories — already holds the asset that matters most in this market: <strong class="text-primary">demand</strong>. Drivers who will charge, repeatedly, for the lifetime of their vehicles. The platforms holding this asset have been told for several years that capturing it requires building or licensing infrastructure. This is not true. It has never been true. It is the consequence of a market in which the genuine alternative — an EV charging as a service platform in the meaningful sense — was not yet available.</p>
 
-      <p>The actual requirement is much simpler: demand on the platform side, and the right platform on the infrastructure side. The platform with users connects through a single integration. The infrastructure platform handles every other aspect of the charging session, end to end, across markets. The session happens. The platform earns. The driver charges. No infrastructure has been built or licensed. No CSMS has been deployed. No bilateral CPO agreements have been negotiated. No compliance team has been hired. The fintech-side framing of the same opportunity is in <a href="/blog/embedded-mobility-services-for-fintechs" class="text-primary underline hover:no-underline">Embedded Mobility Services for Fintechs</a>.</p>
+      <p>The actual requirement is much simpler: demand on the platform side, and the right platform on the infrastructure side. The platform with users connects through a single integration. The infrastructure platform handles every other aspect of the charging session, end to end, across markets. The session happens. The platform earns. The driver charges. No infrastructure has been built or licensed. No CSMS has been deployed. No bilateral CPO agreements have been negotiated. No compliance team has been hired. The fintech-side framing of the same opportunity is in <a href="/blog/ev-charging-for-fintechs" class="text-primary underline hover:no-underline">Embedded Mobility Services for Fintechs</a>.</p>
 
       <p>This is what "you do not need infrastructure to offer charging — you need demand and the right platform" actually means. It is a structural truth about how this market is now organised, not a marketing line. The companies that have understood it are capturing the EV charging revenue available on their user bases without acquiring an operation they do not want and were never built to run.</p>
 
@@ -8799,7 +8965,7 @@ export const blogPosts: BlogPost[] = [
 
       <p>There is a structural reason in-car charging monetisation outperforms app-based OEM charging monetisation, and it is worth naming explicitly.</p>
 
-      <p>The driver did not download the OEM's charging app voluntarily. They bought the vehicle. The app came attached. The engagement with the app is reluctant — drivers use it because the car requires it, not because the app is the best charging interface available. This is why OEM charging apps have historically underperformed on usage: drivers default to third-party apps that they chose, trust, and use across multiple vehicles and contexts. The same pattern applies to other embedded mobility plays — see <a href="/blog/embedded-mobility-services-for-fintechs" class="text-primary underline hover:no-underline">Embedded Mobility Services for Fintechs</a>.</p>
+      <p>The driver did not download the OEM's charging app voluntarily. They bought the vehicle. The app came attached. The engagement with the app is reluctant — drivers use it because the car requires it, not because the app is the best charging interface available. This is why OEM charging apps have historically underperformed on usage: drivers default to third-party apps that they chose, trust, and use across multiple vehicles and contexts. The same pattern applies to other embedded mobility plays — see <a href="/blog/ev-charging-for-fintechs" class="text-primary underline hover:no-underline">Embedded Mobility Services for Fintechs</a>.</p>
 
       <p>The in-car HMI is different. The driver does not choose it — they are already inside it. They turn the car on and it is there. The charging interface on the dashboard does not need to compete with third-party apps for attention because the driver is sitting in front of it at the moment they need it. When the vehicle knows the battery is low and surfaces charging options through the dashboard, the driver acts on that prompt — whereas the same prompt arriving through the OEM's standalone mobile app would be ignored.</p>
 
@@ -8900,7 +9066,7 @@ export const blogPosts: BlogPost[] = [
 
       <p>NetworkCore is the platform built to this specification. It is not a roaming hub — the existing hubs do technical roaming competently and there is no reason to replicate them. NetworkCore is the financial and commercial layer above roaming: the distribution channel that connects Distribution Partners to CPOs globally, handles the complete transaction lifecycle of every cross-border session, and removes the operational burden that has historically prevented cross-border EV charging from scaling the way it should.</p>
 
-      <p>For Distribution Partners, this means one integration gives access to every CPO on the network, in every country the platform covers. Drivers charge. Sessions settle in days. VAT and compliance are handled automatically per jurisdiction. The Distribution Partner offers cross-border charging without building a compliance team, without negotiating per-CPO wholesale agreements, and without taking on the operational cost of running a multi-country financial flow. For how that model opens EV charging up to fintech and wallet products, see <a href="/blog/embedded-mobility-services-for-fintechs" class="text-primary underline hover:no-underline">Embedded Mobility Services for Fintechs</a>.</p>
+      <p>For Distribution Partners, this means one integration gives access to every CPO on the network, in every country the platform covers. Drivers charge. Sessions settle in days. VAT and compliance are handled automatically per jurisdiction. The Distribution Partner offers cross-border charging without building a compliance team, without negotiating per-CPO wholesale agreements, and without taking on the operational cost of running a multi-country financial flow. For how that model opens EV charging up to fintech and wallet products, see <a href="/blog/ev-charging-for-fintechs" class="text-primary underline hover:no-underline">Embedded Mobility Services for Fintechs</a>.</p>
 
       <p>For CPOs, this means demand from Distribution Partners across markets, with sessions routed to their stations at their own published public tariff, settled within days in their own currency. No more waiting for 60-day invoicing cycles from eMSPs. No more wholesale negotiations per counterparty. The CPO publishes its network once, through NetworkCore, and gains access to every Distribution Partner the platform connects it to.</p>
 
@@ -8951,7 +9117,7 @@ export const blogPosts: BlogPost[] = [
 
       <p>OEMs building proprietary charging apps with backend orchestration capability are vertically integrating into a function that is not part of their core product. The result is the cost profile this market has seen repeatedly: significant engineering overhead, a charging app that drivers use reluctantly, and a network that never covers the geography the OEM's drivers actually need. The alternative is open distribution through a transaction layer that settles every session correctly, with free access on public price and a wholesale route where the OEM sets its own margin. For more on that architecture, see <a href="/blog/ev-charging-transaction-platform" class="text-primary underline hover:no-underline">EV Charging Transaction Platform</a>.</p>
 
-      <p>Fintechs and wallets embedding mobility services are being offered integrations that assume they will manage the financial flows of charging sessions themselves — session authorisation, payment capture, revenue reconciliation, VAT across jurisdictions. These are adjacent products to what a fintech was built to do, but they are still distinct products with their own complexity. Acquiring them is a decision. The default should be outsourcing them entirely to infrastructure built for the purpose. We cover the model more broadly in <a href="/blog/embedded-mobility-services-for-fintechs" class="text-primary underline hover:no-underline">embedded mobility services for fintechs</a>.</p>
+      <p>Fintechs and wallets embedding mobility services are being offered integrations that assume they will manage the financial flows of charging sessions themselves — session authorisation, payment capture, revenue reconciliation, VAT across jurisdictions. These are adjacent products to what a fintech was built to do, but they are still distinct products with their own complexity. Acquiring them is a decision. The default should be outsourcing them entirely to infrastructure built for the purpose. We cover the model more broadly in <a href="/blog/ev-charging-for-fintechs" class="text-primary underline hover:no-underline">embedded mobility services for fintechs</a>.</p>
 
       <p>Super-apps and ride-hailing platforms that have EV drivers in their user base are being pitched orchestration platforms as the way to bring charging into their product. The integration cost is real. The operational overhead of running it is real. The revenue, in almost every case, could be found more efficiently by connecting to a distribution layer and letting the platform handle everything between the driver plugging in and the session settling.</p>
 
@@ -9586,7 +9752,7 @@ export const blogPosts: BlogPost[] = [
 
       <p>Compliance across jurisdictions is handled within the infrastructure layer. The fintech does not need to build VAT logic for every market where its drivers charge. It does not need to understand the difference between European invoice-based VAT collection and Mexico's CFDI stamping model, as covered in detail in <a href="/blog/ev-charging-vat">EV Charging VAT</a>. NetworkCore manages that layer — the correct tax treatment per transaction, per jurisdiction, automatically — so the fintech offers the service without acquiring compliance overhead it was not built to carry.</p>
 
-      <p>The broader context for why this matters is established in <a href="/blog/fintech-monetisation-strategies">Fintech Monetisation Strategies</a> and <a href="/blog/new-revenue-streams-for-fintechs">New Revenue Streams for Fintechs</a>. EV charging sits at the intersection of two trends that are already shaping fintech product strategy: the movement toward embedded adjacency services that earn on existing user behaviour, and the electrification of everyday mobility that is generating new recurring transaction volume from a growing user segment. The fintech that embeds EV charging as a service now is not adding a feature. It is taking a position in a category that will define a meaningful slice of its users' weekly financial activity for the next decade.</p>
+      <p>The broader context for why this matters is established in <a href="/blog/ev-charging-for-fintechs">Fintech Monetisation Strategies</a> and <a href="/blog/ev-charging-for-fintechs">New Revenue Streams for Fintechs</a>. EV charging sits at the intersection of two trends that are already shaping fintech product strategy: the movement toward embedded adjacency services that earn on existing user behaviour, and the electrification of everyday mobility that is generating new recurring transaction volume from a growing user segment. The fintech that embeds EV charging as a service now is not adding a feature. It is taking a position in a category that will define a meaningful slice of its users' weekly financial activity for the next decade.</p>
 
       <p>The integration is straightforward. The revenue is real. The infrastructure to make it work is ready.</p>
     `,
@@ -9595,7 +9761,7 @@ export const blogPosts: BlogPost[] = [
     author: "NetworkCore Team",
     publishedAt: "2026-04-15",
     updatedAt: "2026-11-03",
-    published: true,
+    published: false,
     metaTitle: "Embedded Mobility Services for Fintechs: EV Charging as a Service | NetworkCore",
     metaDescription: "Embedded mobility services for fintechs turn EV charging into a native product. Free on public price, margin on wholesale, no balance sheet risk, settled in days.",
     tags: ["Fintech", "Embedded Services", "EV Charging", "Revenue Strategy", "Distribution Partners"]
@@ -9881,7 +10047,7 @@ export const blogPosts: BlogPost[] = [
 
       <p><strong class="text-primary">Demand-side EV charging</strong> looks different depending on which platform is doing the integrating. The commercial angle, the user relationship, and the session volume all vary. What does not vary is the underlying structure: one integration, transparent pricing, automated settlement, free access on public price.</p>
 
-      <p>Wallets and neobanks handle their users' financial lives. EV charging is a recurring expenditure — predictable, high frequency, growing. A digital wallet that adds <strong class="text-primary">demand-side EV charging</strong> through a single API integration gives its users a genuinely useful feature at no cost on public price. The payment experience is already native to the wallet. The charging transaction becomes one more category within it, deepening the relationship without any additional user acquisition cost. <a href="/blog/fintech-monetisation-strategies">Fintech Monetisation Strategies</a> covers this adjacency in detail — but the core logic is simple: embed where the money already flows.</p>
+      <p>Wallets and neobanks handle their users' financial lives. EV charging is a recurring expenditure — predictable, high frequency, growing. A digital wallet that adds <strong class="text-primary">demand-side EV charging</strong> through a single API integration gives its users a genuinely useful feature at no cost on public price. The payment experience is already native to the wallet. The charging transaction becomes one more category within it, deepening the relationship without any additional user acquisition cost. <a href="/blog/ev-charging-for-fintechs">Fintech Monetisation Strategies</a> covers this adjacency in detail — but the core logic is simple: embed where the money already flows.</p>
 
       <p>Fleet management platforms and corporate mobility tools represent the highest-volume segment of <strong class="text-primary">demand-side EV charging</strong>. Fleet vehicles charge constantly, across multiple networks, in multiple markets. The <a href="/blog/fleet-charging-settlement">Fleet Charging Settlement</a> problem — fragmented invoicing, manual reconciliation, opaque cost attribution — is precisely what demand-side infrastructure solves. A fleet platform that integrates <strong class="text-primary">demand-side EV charging</strong> through NetworkCore gives its operators consolidated settlement, per-vehicle cost visibility, and automated compliance handling, and the option to buy at wholesale and price the session volume it was already managing as a cost.</p>
 
@@ -9948,7 +10114,7 @@ export const blogPosts: BlogPost[] = [
 
       <p>The <strong class="text-primary">charging as a service market</strong> encompasses a wide range of Distribution Partner types, each with a different relationship to their user base and a different angle on the charging transaction.</p>
 
-      <p>Wallets and fintech platforms already handle their users' daily financial transactions. EV charging is one more transaction category — high frequency, recurring, and easily embedded within an existing payment interface. A digital wallet that adds charging access through the CaaS model adds a service its users need without building anything new. On wholesale, every session carries whatever margin the wallet sets. As explored in <a href="/blog/fintech-monetisation-strategies">Fintech Monetisation Strategies</a>, embedding recurring energy transactions is one of the most durable adjacencies available to a financial platform today.</p>
+      <p>Wallets and fintech platforms already handle their users' daily financial transactions. EV charging is one more transaction category — high frequency, recurring, and easily embedded within an existing payment interface. A digital wallet that adds charging access through the CaaS model adds a service its users need without building anything new. On wholesale, every session carries whatever margin the wallet sets. As explored in <a href="/blog/ev-charging-for-fintechs">Fintech Monetisation Strategies</a>, embedding recurring energy transactions is one of the most durable adjacencies available to a financial platform today.</p>
 
       <p>Fleet operators and fleet software platforms represent the largest single segment of the <strong class="text-primary">charging as a service market</strong> by commercial volume. Fleets need charging everywhere their vehicles operate — not just at the depot. The CaaS model allows them to access public charging networks across geographies through a single commercial relationship, with consolidated invoicing and automated settlement. The <a href="/blog/fleet-charging-settlement">Fleet Charging Settlement</a> problem — multiple CPO invoices, manual reconciliation, fragmented reporting — is precisely what the <strong class="text-primary">charging as a service market</strong> is designed to solve.</p>
 
@@ -10464,7 +10630,7 @@ export const blogPosts: BlogPost[] = [
 
       <p>Affiliate revenue is structurally different from commission revenue in one important way: it is not contingent on the platform's core transaction. A commission model earns nothing when users are not transacting. An affiliate or embedded-service model can generate revenue on the same user base from an entirely separate activity — one that the platform enables but does not need to build itself.</p>
 
-      <p>The most sophisticated marketplace platforms are increasingly treating affiliate integrations not as a supplementary advertising format but as a genuine product extension. The platform sources an adjacent service, integrates it into the user experience, and earns a recurring share of the revenue that flows through it. For the user, it is a convenience. For the platform, it is a <a href="/blog/new-revenue-streams-for-fintechs">new income line</a> with near-zero marginal cost.</p>
+      <p>The most sophisticated marketplace platforms are increasingly treating affiliate integrations not as a supplementary advertising format but as a genuine product extension. The platform sources an adjacent service, integrates it into the user experience, and earns a recurring share of the revenue that flows through it. For the user, it is a convenience. For the platform, it is a <a href="/blog/ev-charging-for-fintechs">new income line</a> with near-zero marginal cost.</p>
 
       <p>The performance data on affiliate channels broadly supports this approach. Affiliate-driven customer acquisition consistently delivers lower cost and higher retention than paid acquisition through conventional advertising channels — a dynamic that is particularly relevant in emerging markets where customer acquisition costs are rising as competition among platforms intensifies.</p>
 
@@ -11269,7 +11435,7 @@ export const blogPosts: BlogPost[] = [
     author: "NetworkCore",
     publishedAt: "2026-03-24",
     updatedAt: "2026-11-03",
-    published: true,
+    published: false,
     metaTitle: "Fintech Monetisation Strategies: EV Charging as a Revenue Layer | NetworkCore",
     metaDescription: "Discover why EV charging is the next structural fintech monetisation strategy. Learn how fintechs can embed recurring charging revenue without operational burden.",
     tags: ["Fintech", "Monetisation", "EV Charging", "Revenue Models", "Super Apps"]
@@ -12048,7 +12214,7 @@ export const blogPosts: BlogPost[] = [
 
       <p>The charging session occurs. The transaction clears. On wholesale, your margin is yours.</p>
 
-      <p>In <a href="/blog/fintech-adjacency-revenue">fintech adjacency revenue</a>, we explored how adjacent transaction categories deepen ecosystem relevance. Charging is precisely that type of adjacency.</p>
+      <p>In <a href="/blog/ev-charging-for-fintechs">fintech adjacency revenue</a>, we explored how adjacent transaction categories deepen ecosystem relevance. Charging is precisely that type of adjacency.</p>
 
       <h2>Insurance and Trust-Based Monetisation</h2>
 
@@ -12167,7 +12333,7 @@ export const blogPosts: BlogPost[] = [
     author: "NetworkCore Team",
     publishedAt: "2026-03-18",
     updatedAt: "2026-11-03",
-    published: true,
+    published: false,
     metaTitle: "New Revenue Streams for Fintechs: Why EV Charging Is the Next Structural Adjacency | NetworkCore",
     metaDescription: "Discover why EV charging is the next structural adjacency for fintechs. Learn how transaction-based charging-as-a-service creates recurring new revenue streams for fintechs.",
     tags: ["Fintech", "Revenue Streams", "EV Charging", "Financial Infrastructure", "Payments", "Charging-as-a-Service"]
@@ -12615,7 +12781,7 @@ export const blogPosts: BlogPost[] = [
 
       <p>Charging becomes a passive, transaction-driven revenue stream — not a software subscription liability.</p>
 
-      <p>This aligns with what we explored in <a href="/blog/ev-charging-as-a-service">Charging as a service business model</a> and <a href="/blog/fintech-adjacency-revenue">Fintech adjacency revenue</a>.</p>
+      <p>This aligns with what we explored in <a href="/blog/ev-charging-as-a-service">Charging as a service business model</a> and <a href="/blog/ev-charging-for-fintechs">Fintech adjacency revenue</a>.</p>
 
       <h2>Setting the Standard for Transparent Margins</h2>
 
@@ -12728,7 +12894,7 @@ export const blogPosts: BlogPost[] = [
         <li>Financially structured.</li>
       </ul>
 
-      <p>From a fintech adjacency perspective — as explored in <a href="/blog/fintech-adjacency-revenue">Fintech adjacency revenue</a> — charging is one of the most natural transaction categories to embed into an existing digital ecosystem.</p>
+      <p>From a fintech adjacency perspective — as explored in <a href="/blog/ev-charging-for-fintechs">Fintech adjacency revenue</a> — charging is one of the most natural transaction categories to embed into an existing digital ecosystem.</p>
 
       <p>It increases transaction density without requiring new customer acquisition.</p>
 
@@ -13850,7 +14016,7 @@ export const blogPosts: BlogPost[] = [
 
       <p>EV charging is now embedded in rental fleets, corporate fleets, connected vehicles, fintech wallets, parking platforms, super apps, and insurance offerings. It is no longer confined to dedicated charging applications.</p>
 
-      <p>Rental car companies transitioning to EV fleets require seamless charging across geographies without exposing customers to fragmented billing experiences. OEMs embedding charging into connected vehicles must ensure that authentication through Plug and Charge aligns with settlement logic behind the scenes, as discussed in <a href="/blog/ev-charging-for-connected-cars">EV charging for connected cars</a>. Fleet operators require predictable cost structures and liquidity discipline, themes we examined in <a href="/blog/fleet-ev-charging-payments">Fleet EV charging payments</a>. Fintech platforms view charging as adjacency revenue, as outlined in <a href="/blog/fintech-adjacency-revenue">Fintech adjacency revenue</a>. Super apps exploring expansion strategies increasingly see electrified mobility as a natural next layer.</p>
+      <p>Rental car companies transitioning to EV fleets require seamless charging across geographies without exposing customers to fragmented billing experiences. OEMs embedding charging into connected vehicles must ensure that authentication through Plug and Charge aligns with settlement logic behind the scenes, as discussed in <a href="/blog/ev-charging-for-connected-cars">EV charging for connected cars</a>. Fleet operators require predictable cost structures and liquidity discipline, themes we examined in <a href="/blog/fleet-ev-charging-payments">Fleet EV charging payments</a>. Fintech platforms view charging as adjacency revenue, as outlined in <a href="/blog/ev-charging-for-fintechs">Fintech adjacency revenue</a>. Super apps exploring expansion strategies increasingly see electrified mobility as a natural next layer.</p>
 
       <p>Each of these participants interacts with charging not as infrastructure owners, but as demand orchestrators.</p>
 
@@ -14144,7 +14310,7 @@ export const blogPosts: BlogPost[] = [
 
       <p>For OEMs, fleets, fintech platforms, and super apps, the value of EV charging lies in embedding it as a transaction layer within their ecosystem.</p>
 
-      <p>We discussed this in <a href="/blog/fintech-adjacency-revenue">Fintech adjacency revenue</a>, <a href="/blog/super-app-expansion-strategy">Super app expansion strategy</a>, and <a href="/blog/embedded-services-for-fintechs">Embedded services for fintechs</a>.</p>
+      <p>We discussed this in <a href="/blog/ev-charging-for-fintechs">Fintech adjacency revenue</a>, <a href="/blog/super-app-expansion-strategy">Super app expansion strategy</a>, and <a href="/blog/ev-charging-for-fintechs">Embedded services for fintechs</a>.</p>
 
       <p>Demand platforms do not want to own infrastructure. They want to monetise transaction flow without distorting user trust.</p>
 
@@ -14715,7 +14881,7 @@ export const blogPosts: BlogPost[] = [
 
       <p><strong class="text-primary">Fintech adjacency revenue</strong> connects directly to multiple structural themes we have outlined:</p>
 
-      <p>In <a href="/blog/embedded-services-for-fintechs">Embedded services for fintechs</a>, we explained how daily-life utilities deepen engagement beyond core payments.</p>
+      <p>In <a href="/blog/ev-charging-for-fintechs">Embedded services for fintechs</a>, we explained how daily-life utilities deepen engagement beyond core payments.</p>
 
       <p>In <a href="/blog/super-app-revenue-streams">Super app revenue streams</a>, we showed how recurring, real-world transactions anchor retention.</p>
 
@@ -14788,7 +14954,7 @@ export const blogPosts: BlogPost[] = [
     author: "NetworkCore",
     publishedAt: "2026-02-24",
     updatedAt: "2026-11-03",
-    published: true,
+    published: false,
     metaTitle: "Fintech Adjacency Revenue | EV Charging Transaction Layer",
     metaDescription: "Why EV charging is the next logical fintech adjacency revenue opportunity. Embed real-world transactions into existing platforms without infrastructure ownership.",
     tags: ["Fintech", "Adjacency Revenue", "EV Charging", "Payments", "Transaction Infrastructure"],
@@ -15353,7 +15519,7 @@ export const blogPosts: BlogPost[] = [
 
       <p>The <strong class="text-primary">EV charging payment platform</strong> becomes the backbone that allows this expansion without multiplying complexity.</p>
 
-      <p>This aligns with our broader <a href="/blog/embedded-services-for-fintechs">embedded services for fintechs</a> and <a href="/blog/super-app-revenue-streams">super app revenue streams</a> knowledge cluster. Charging is becoming a financial product layered into digital ecosystems.</p>
+      <p>This aligns with our broader <a href="/blog/ev-charging-for-fintechs">embedded services for fintechs</a> and <a href="/blog/super-app-revenue-streams">super app revenue streams</a> knowledge cluster. Charging is becoming a financial product layered into digital ecosystems.</p>
 
       <p>Without a coherent payment infrastructure, this expansion stalls.</p>
 
@@ -16476,7 +16642,7 @@ export const blogPosts: BlogPost[] = [
         <li>Insurance</li>
         <li>FX</li>
         <li>Mobility services</li>
-        <li>Other <a href="/blog/embedded-services-for-fintechs">embedded services for fintechs</a> and platforms</li>
+        <li>Other <a href="/blog/ev-charging-for-fintechs">embedded services for fintechs</a> and platforms</li>
       </ul>
 
       <p>Users don't care who owns the rails. They care that charging works, pricing is fair, and the experience is simple.</p>
@@ -17124,7 +17290,7 @@ export const blogPosts: BlogPost[] = [
       <p>A roaming hub that handles settlement and pricing properly:</p>
 
       <ul>
-        <li>Enables embedded charging (see our post: <a href="/blog/embedded-services-for-fintechs">embedded services for fintechs</a>)</li>
+        <li>Enables embedded charging (see our post: <a href="/blog/ev-charging-for-fintechs">embedded services for fintechs</a>)</li>
         <li>Preserves user trust</li>
         <li>Simplifies expansion</li>
         <li>Creates predictable revenue</li>
@@ -17332,7 +17498,7 @@ export const blogPosts: BlogPost[] = [
 
       <p>A strong <strong class="text-primary">super app ecosystem strategy</strong> is not about more features. It is about deeper integration into everyday life.</p>
 
-      <p>EV charging, offered as an <a href="/blog/embedded-services-for-fintechs">embedded service</a>, checks every box:</p>
+      <p>EV charging, offered as an <a href="/blog/ev-charging-for-fintechs">embedded service</a>, checks every box:</p>
 
       <ul>
         <li>High frequency</li>
@@ -17625,7 +17791,7 @@ export const blogPosts: BlogPost[] = [
     author: "NetworkCore Marketing Team",
     publishedAt: "2026-02-10",
     updatedAt: "2026-11-04",
-    published: true,
+    published: false,
     metaTitle: "Embedded Services for Fintechs: Why EV Charging Is the Next High-Value Layer | NetworkCore",
     metaDescription: "Discover why EV charging is the next high-value embedded service for fintechs. Learn how to add EV charging to your platform without infrastructure ownership.",
     tags: ["Embedded Services for Fintechs", "Fintech", "EV Charging", "Embedded Finance", "Platform Economy"]
@@ -19418,7 +19584,7 @@ export const blogPosts: BlogPost[] = [
 
       <p>For <a href="/charge-point-operators">charge point operators</a>, this means costs scale with real activity rather than theoretical capacity. For distribution platforms — including rental car companies, OEMs, fintech wallets, and mobility apps — it means charging can be embedded as a revenue layer without absorbing fixed software liabilities.</p>
 
-      <p>As explored in <a href="/blog/charging-as-a-service-business-model">Charging as a service business model</a> and <a href="/blog/fintech-adjacency-revenue">Fintech adjacency revenue</a>, distribution platforms generate mobility activity. A transaction-based charging infrastructure allows them to participate economically in that activity without distorting public pricing or imposing subscription friction.</p>
+      <p>As explored in <a href="/blog/charging-as-a-service-business-model">Charging as a service business model</a> and <a href="/blog/ev-charging-for-fintechs">Fintech adjacency revenue</a>, distribution platforms generate mobility activity. A transaction-based charging infrastructure allows them to participate economically in that activity without distorting public pricing or imposing subscription friction.</p>
 
       <h2>NetworkCore's Structural Logic</h2>
 
