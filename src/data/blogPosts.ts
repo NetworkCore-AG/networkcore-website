@@ -63,6 +63,198 @@ export const calculateReadingTime = (content: string): number => {
 // Add your blog posts here - newest first
 export const blogPosts: BlogPost[] = [
   {
+    slug: "ev-charging-value-chain",
+    title: "The EV Charging Value Chain: Who Does What, and Where the Money Actually Accrues",
+    excerpt: "The EV charging value chain has eleven commercial roles and value does not distribute evenly across them. It concentrates where scarcity sits: grid-connected sites and driver relationships. The problem is that those two are held by different parties, and the link between them was built last and built badly.",
+    content: `
+<p>The conclusion first: the <strong class="text-primary">EV charging value chain</strong> is usually drawn as a technical diagram, which hides the only question that matters commercially: where does value accrue, and why there rather than somewhere else.</p>
+
+<p>Answered properly, the chain has eleven distinct commercial roles, and value distributes across them extremely unevenly. It concentrates, as it always does, around scarcity and around proximity to the customer. In charging that means two positions: grid-connected sites in good locations, and the driver relationship. Everything else, hardware, management software, the interoperability protocols themselves, is abundant, standardised or commoditising, and earns accordingly.</p>
+
+<p>The structural problem is that those two valuable positions are held by different parties who cannot easily reach each other, and the link between them was the last part of the chain to be built, in most markets built badly. That link is where the industry's unclaimed value sits.</p>
+
+<p>This is the commercial map. For the technical one, layer by layer, see <a href="/blog/ev-charging-stack-explained" class="text-primary underline hover:no-underline">The EV Charging Stack Explained</a>.</p>
+
+<h2>The eleven roles</h2>
+
+<p>Start with who is actually in the chain, defined by commercial function rather than by technology. Many of these are performed by the same company, which is part of why the economics get muddled.</p>
+
+<div class="overflow-x-auto my-8">
+  <table class="w-full border-collapse text-left text-sm md:text-base">
+    <thead>
+      <tr class="border-b border-border">
+        <th class="py-3 pr-4 font-semibold text-foreground">Role</th>
+        <th class="py-3 pr-4 font-semibold text-foreground">What it contributes</th>
+        <th class="py-3 pr-4 font-semibold text-foreground">Who typically performs it</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr class="border-b border-border/50"><td class="py-3 pr-4 font-medium text-foreground">1. Energy supply</td><td class="py-3 pr-4 text-foreground/80">The electricity itself</td><td class="py-3 pr-4 text-foreground/80">Utilities, retailers, generators</td></tr>
+      <tr class="border-b border-border/50"><td class="py-3 pr-4 font-medium text-foreground">2. Grid connection</td><td class="py-3 pr-4 text-foreground/80">Capacity to the site</td><td class="py-3 pr-4 text-foreground/80">DSOs, network operators</td></tr>
+      <tr class="border-b border-border/50"><td class="py-3 pr-4 font-medium text-foreground">3. Hardware</td><td class="py-3 pr-4 text-foreground/80">Chargers, connectors, cabling</td><td class="py-3 pr-4 text-foreground/80">Manufacturers</td></tr>
+      <tr class="border-b border-border/50"><td class="py-3 pr-4 font-medium text-foreground">4. Site</td><td class="py-3 pr-4 text-foreground/80">The land and the location</td><td class="py-3 pr-4 text-foreground/80">Property owners, retailers, hosts</td></tr>
+      <tr class="border-b border-border/50"><td class="py-3 pr-4 font-medium text-foreground">5. Capital</td><td class="py-3 pr-4 text-foreground/80">Funding the asset</td><td class="py-3 pr-4 text-foreground/80">Operators, infrastructure funds, CaaS providers</td></tr>
+      <tr class="border-b border-border/50"><td class="py-3 pr-4 font-medium text-foreground">6. Operation</td><td class="py-3 pr-4 text-foreground/80">Running and maintaining chargers</td><td class="py-3 pr-4 text-foreground/80">Charge point operators</td></tr>
+      <tr class="border-b border-border/50"><td class="py-3 pr-4 font-medium text-foreground">7. Management software</td><td class="py-3 pr-4 text-foreground/80">Controlling the estate</td><td class="py-3 pr-4 text-foreground/80">CSMS and CPMS vendors</td></tr>
+      <tr class="border-b border-border/50"><td class="py-3 pr-4 font-medium text-foreground">8. Interoperability</td><td class="py-3 pr-4 text-foreground/80">Connecting networks to each other</td><td class="py-3 pr-4 text-foreground/80">Standards bodies, roaming hubs</td></tr>
+      <tr class="border-b border-border/50"><td class="py-3 pr-4 font-medium text-foreground">9. Clearing and settlement</td><td class="py-3 pr-4 text-foreground/80">Moving and dividing the money</td><td class="py-3 pr-4 text-foreground/80">Payment providers, settlement layers</td></tr>
+      <tr class="border-b border-border/50"><td class="py-3 pr-4 font-medium text-foreground">10. Distribution</td><td class="py-3 pr-4 text-foreground/80">Bringing the driver to the charger</td><td class="py-3 pr-4 text-foreground/80">Apps, OEMs, fleets, aggregators</td></tr>
+      <tr class="border-b border-border/50"><td class="py-3 pr-4 font-medium text-foreground">11. Customer relationship</td><td class="py-3 pr-4 text-foreground/80">Owning the driver</td><td class="py-3 pr-4 text-foreground/80">Whoever the driver actually uses</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<p>Eleven roles, one driver, one session. A single charging event passes through every one of them.</p>
+
+<h2>Where value accrues, and why</h2>
+
+<p>Value in any chain accrues to scarcity and to customer proximity. Apply that test and the charging chain sorts cleanly into three tiers.</p>
+
+<h3>Thin: the commoditising middle</h3>
+
+<p><strong class="text-primary">Energy supply</strong> is the purest commodity in the chain. The operator is a price-taker, margins are thin, and differentiation is close to impossible except through timing, which is an energy-trading capability rather than a charging one.</p>
+
+<p><strong class="text-primary">Hardware</strong> is following the path of every maturing hardware category: standardised interfaces, more manufacturers, falling prices. Connector standards have largely consolidated, which removes the main source of lock-in. Manufacturers compete on reliability and power, both of which the competition is also improving.</p>
+
+<p><strong class="text-primary">Management software</strong> is a healthy, competitive software market where buying beats building for almost every operator. It is necessary, it is a genuine business, and it is not where outsized value accrues. The buyer's view is in <a href="/blog/charging-management-software" class="text-primary underline hover:no-underline">Charging Management Software</a>.</p>
+
+<p><strong class="text-primary">Interoperability</strong> is the most interesting case, because the protocol itself captures no value at all by design. OCPI is open, free, and maintained by a non-profit. Nobody earns from the standard. What roaming hubs have historically monetised is not the protocol but the commercial arrangements layered on top of it, which is a different thing and, as the next section argues, a fragile position.</p>
+
+<h3>Scarce: where value genuinely concentrates</h3>
+
+<p><strong class="text-primary">Grid-connected sites.</strong> This is the most underpriced asset in charging. A good location with substantial existing grid capacity is extremely hard to replicate: land in the right place is finite, and grid connection involves queues frequently measured in twelve to twenty-four months, with upgrade costs that can exceed the hardware they serve. The charger bolted to that connection depreciates on a ten-year cycle and will be replaced. The land and the connection do not. In an industry where power per site keeps rising, grid capacity appreciates while hardware depreciates, and portfolios should be priced accordingly.</p>
+
+<p><strong class="text-primary">The driver relationship.</strong> The other scarce position, and the one most contested. Whoever the driver actually uses to find and pay for charging holds the demand, and demand is the binding constraint on the entire industry. Public fast charging runs at roughly 16% utilisation against a profitability floor around 15%, which means the chain's central economic problem is not supply, it is matching. Whoever solves matching holds leverage.</p>
+
+<h3>Unclaimed: the gap between them</h3>
+
+<p>Clearing and settlement sits between the two scarce positions and has no standard, no certification, and no non-profit steward. OCPI standardises the record of what happened in a session. Nothing standardises the money that should follow it.</p>
+
+<p>That absence is not a minor gap. It is the reason the chain's two valuable positions cannot reach each other efficiently, and it is where the industry's unclaimed value sits. The detail is in <a href="/blog/ev-charging-financial-backbone" class="text-primary underline hover:no-underline">EV Charging Financial Backbone</a>.</p>
+
+<h2>The structural problem in one sentence</h2>
+
+<p>The party with the chargers and the party with the drivers are almost never the same party, and the link between them was built last.</p>
+
+<p>A charge point operator has capital in the ground, a grid connection it waited two years for, and an asset whose returns depend entirely on utilisation. What it does not have is a relationship with most of the drivers who could use it. A supermarket charger is used by whoever happens to be shopping.</p>
+
+<p>An automaker, a bank, a fleet platform or a mobility app has exactly the opposite position: a verified relationship with thousands of drivers, payment credentials on file, and no infrastructure whatsoever.</p>
+
+<p>Each holds precisely what the other needs. The chain's efficiency depends almost entirely on how well those two are connected, and the connecting role, clearing and distribution, is the one the industry built last and least deliberately.</p>
+
+<h2>The three leaks</h2>
+
+<p>Value in the EV charging value chain is lost in three distinct ways, and the distinction between them matters because they have different remedies.</p>
+
+<h3>Leak one: transfer</h3>
+
+<p>Wholesale pricing moves value from the operator to an intermediary without creating anything.</p>
+
+<p>Under the conventional roaming arrangement, the operator sells at a wholesale rate and an intermediary marks it up before the driver sees a price. The operator loses margin and pricing visibility. The driver pays more than the operator charged, and frequently sees a figure that contradicts the station screen.</p>
+
+<p>This is a pure transfer. Value moves sideways rather than being created. It is also unstable, because it depends on the operator and the driver not being able to see each other clearly, and transparency requirements across major markets are steadily removing that opacity. The dynamics are covered in <a href="/blog/ev-charging-pricing-transparency" class="text-primary underline hover:no-underline">EV Charging Pricing Transparency</a>.</p>
+
+<h3>Leak two: destruction</h3>
+
+<p>Settlement delay destroys value that nobody captures.</p>
+
+<p>When an operator waits thirty, sixty or ninety days to be paid for energy already delivered, the capital trapped in that cycle is not earning for anyone. It is not transferred to the intermediary. It simply sits.</p>
+
+<p>For a capital-intensive business trying to fund the next site, that is a direct constraint on growth, and the loss compounds: slower capital recycling means fewer sites, which means less coverage, which means lower adoption. This is deadweight loss, the worst category, because removing it makes everyone better off and nobody worse off. See <a href="/blog/cpo-settlement-timing" class="text-primary underline hover:no-underline">CPO Settlement Timing</a>.</p>
+
+<h3>Leak three: non-creation</h3>
+
+<p>Demand fragmentation means value is never created at all, and this is by far the largest leak.</p>
+
+<p>A charger sitting idle while a driver three streets away cannot reach it is a transaction that should have happened and did not. At roughly 16% utilisation, the industry is leaving the overwhelming majority of its installed capacity unsold. The energy was available. The driver wanted it. The matching failed.</p>
+
+<p>The cause is structural. Demand sits inside dozens of separate platforms, each holding a slice of the driving population, and no operator can practically integrate with all of them individually. The mechanics are in <a href="/blog/demand-aggregation-platforms" class="text-primary underline hover:no-underline">Demand Aggregation Platforms</a>.</p>
+
+<p>Of the three, only the first has a winner. The second and third are losses to the entire chain, including the driver.</p>
+
+<h2>The sequencing problem</h2>
+
+<p>Here is the observation that explains why the chain is shaped this way, and why that shape is not inevitable.</p>
+
+<p>Mature charging markets built the value chain in a particular order, and the order was dictated by urgency rather than design:</p>
+
+<ul>
+  <li><strong class="text-primary">Hardware first</strong>, because without chargers there is nothing.</li>
+  <li><strong class="text-primary">Management software second</strong>, because the chargers had to be run.</li>
+  <li><strong class="text-primary">Technical interoperability third</strong>, once drivers started crossing network boundaries.</li>
+  <li><strong class="text-primary">The commercial layer last</strong>, bolted onto a structure that had not been designed to carry it.</li>
+</ul>
+
+<p>Each step was rational in isolation. The cumulative result was not. By the time the industry addressed how money should move between parties, the architecture was fixed, the relationships were contractual, and the commercial model available was whatever could be fitted onto the technical layer already in place. That is how an industry ends up with wholesale pricing that obscures the operator's own tariff, settlement measured in months, and access fees charged regardless of value delivered.</p>
+
+<p>Those markets are now working to move past it, and finding it slow, because a decade of arrangements is difficult to unwind. The protocols were open and have evolved well. The commercial conventions were not standardised and have proved far stickier.</p>
+
+<p>Markets building now have a choice those markets no longer have.</p>
+
+<p>A market in the earlier stages of public charging deployment is laying its physical infrastructure and its commercial conventions at the same time. The commercial layer does not have to be bolted on afterwards, because there is no afterwards yet. It can be specified alongside the hardware, which is the only moment at which specifying it is cheap.</p>
+
+<p>This matters across Latin America, parts of Asia, Africa and the Middle East, and it is the explicit reason NetworkCore built for Mexico first rather than entering an established market. The conventions a market sets while its network is small become the conventions it lives with once the network is large, and the cost of changing them rises with every site installed.</p>
+
+<p>The practical point for anyone building in those markets: the commercial layer is a design decision with a window, and the window closes as the network grows. Decide how price reaches the driver, how fast operators are paid, and how demand finds supply while those questions are still open.</p>
+
+<h2>What a well-built commercial layer looks like</h2>
+
+<p>Working backwards from the three leaks, the specification is not complicated.</p>
+
+<p><strong class="text-primary">On transfer.</strong> The operator's own transparent public price should reach the driver intact. The operator keeps pricing sovereignty, the driver sees a price that matches their bill, and no value is extracted between them for the privilege of connection.</p>
+
+<p><strong class="text-primary">On destruction.</strong> Settlement should be fast and per session, so capital recycles into the next site rather than sitting in a clearing cycle, and so every payment ties back to the session that produced it.</p>
+
+<p><strong class="text-primary">On non-creation.</strong> Demand should be aggregated once and delivered to operators through a single connection, so that each operator reaches the whole addressable market rather than the fraction it could integrate with alone.</p>
+
+<p>And the commercial model should be a channel rather than a toll. A connection that charges for access earns whether or not it delivers. A connection that earns a commission on delivered sessions earns only by raising utilisation, which aligns it with the operator's single most important metric. The comparison is in <a href="/blog/ev-charger-platform-vs-roaming-hub" class="text-primary underline hover:no-underline">EV Charger Platform vs Roaming Hub</a>.</p>
+
+<h2>Who benefits</h2>
+
+<p>Worth being explicit, because this is not a zero-sum rearrangement.</p>
+
+<p><strong class="text-primary">Drivers</strong> get transparent pricing they can trust, access to every charger through whatever product they already use, and a larger usable network without a single additional charger being built.</p>
+
+<p><strong class="text-primary">Operators</strong> get higher utilisation on assets already funded, faster capital recycling, and retained pricing control.</p>
+
+<p><strong class="text-primary">Distribution partners</strong> get a charging proposition for their users without becoming charging companies.</p>
+
+<p><strong class="text-primary">The market as a whole</strong> gets better charging economics, which is what attracts the investment that builds the next wave of infrastructure. Removing deadweight loss and unlocking uncreated value makes the entire chain more investable, and a more investable chain builds more chargers. The consumer benefit is not a side effect of a better commercial layer. It is the direct consequence of it.</p>
+
+<h2>Where NetworkCore sits</h2>
+
+<p>Precisely one position: the clearing and distribution link between the chain's two scarce assets.</p>
+
+<p>Not energy, not hardware, not sites, not capital, not operation, not management software. NetworkCore does not run chargers and does not compete with a CSMS. It is OCPI-native and interoperates with the technical interoperability layer rather than replacing it, because that layer works and the industry has rightly converged on it.</p>
+
+<p>What it does is occupy role 9 and role 10 together, which is the combination that addresses all three leaks at once: aggregating demand from <a href="/distribution-partners" class="text-primary underline hover:no-underline">Distribution Partners</a> and routing it to <a href="/charging-partners" class="text-primary underline hover:no-underline">operators</a>, settling each session fast at the operator's own transparent public price, and handling the tax, invoicing, compliance and disputes that sit beneath. There are no access or membership fees. The commission is earned on delivered sessions, which means the channel is paid for creating value rather than for granting access.</p>
+
+<p>And in markets where the commercial conventions are still being written, there is an obligation attached to that position. Being early means the arrangements we set become reference points, and we would rather the reference point be transparent pricing and fast settlement than a replication of what mature markets are now trying to escape. That is as much the reason for publishing this as anything commercial.</p>
+
+<h2>The position</h2>
+
+<p>The EV charging value chain rewards scarcity and customer proximity, as every chain does. In charging that means two positions matter above all others: grid-connected sites in good locations, and the driver relationship. Hardware, management software and the interoperability protocols are necessary, competitive and commoditising, and should be bought rather than fought over.</p>
+
+<p>The chain's defining weakness is that those two valuable positions sit with different parties, and the link between them was constructed last, under constraints set by everything built before it. That is why value leaks in three ways: transferred through wholesale markup, destroyed by settlement delay, and never created at all when idle chargers and unserved drivers fail to find each other.</p>
+
+<p>The third leak is the largest by an order of magnitude. An industry operating at roughly 16% utilisation is not short of chargers. It is short of matching.</p>
+
+<p>Markets building their networks now are, briefly, in a position to construct that link deliberately rather than inherit it. That window is worth using, because it closes quietly, and because what gets built into a market's commercial conventions early is what its drivers pay for a decade later.</p>
+
+<p>Reach the team at <a href="/#contact" class="text-primary underline hover:no-underline">networkcore.org</a> to discuss where you sit in the chain.</p>
+
+<p><a href="/#contact" class="text-primary underline hover:no-underline">Talk to our team →</a> · <a href="/how-it-works" class="text-primary underline hover:no-underline">See how it works →</a> · <a href="/pricing" class="text-primary underline hover:no-underline">Two ways to buy →</a></p>
+`,
+    featuredImage: "/images/blog/ev-charging-value-chain.jpg",
+    category: "Industry Insights",
+    author: "NetworkCore Team",
+    publishedAt: "2026-12-11",
+    published: true,
+    metaTitle: "The EV Charging Value Chain | NetworkCore",
+    metaDescription: "Eleven commercial roles in EV charging, and where value actually accrues: grid-connected sites and the driver relationship. Why the link between them was built last, and the three ways value leaks out of the chain.",
+    tags: ["EV Charging Value Chain", "Industry Insights", "Settlement", "Utilisation", "Charge Point Operators", "Distribution Partners"]
+  },
+  {
     slug: "ev-charging-for-fintechs",
     title: "EV Charging for Fintechs: The Next Adjacency, After Spending and Movement",
     excerpt: "Interchange monetised spending. FX monetised movement. EV charging monetises electrified mobility, and it is the rare adjacency that is payment-native, high-frequency and non-discretionary. Why it fits a fintech, what it earns, and the higher bar a financial brand has to clear.",
