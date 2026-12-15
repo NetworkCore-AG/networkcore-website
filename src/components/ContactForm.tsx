@@ -125,7 +125,7 @@ const ContactForm = ({ heroMode = false, compact = false, fallbackMessage = "Pri
         toast({
           variant: "destructive",
           title: t('contact:form.error', 'Error'),
-          description: t('contact:form.errorDescription', 'Failed to send message. Please email us directly at victor.p@networkcore.org'),
+          description: t('contact:form.errorDescription', 'Failed to send message. Please try again in a moment, or reach us at hello [at] networkcore [dot] org'),
         });
       }
     } finally {

@@ -139,7 +139,7 @@ const WorkWithUs = () => {
           variant: 'destructive',
           title: 'Something went wrong',
           description:
-            'Something went wrong saving your application. Please refresh and try again, or email hello@networkcore.org.',
+            'Something went wrong saving your application. Please refresh and try again, or reach us at hello [at] networkcore [dot] org.',
         });
         return;
       }
@@ -156,7 +156,7 @@ const WorkWithUs = () => {
         variant: 'destructive',
         title: 'Something went wrong',
         description:
-          'Something went wrong saving your application. Please refresh and try again, or email hello@networkcore.org.',
+          'Something went wrong saving your application. Please refresh and try again, or reach us at hello [at] networkcore [dot] org.',
       });
     } finally {
       setSubmitting(false);

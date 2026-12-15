@@ -107,7 +107,7 @@ const NetworkAccess = () => {
       toast({
         variant: "destructive",
         title: "Error",
-        description: "Failed to send message. Please email us directly at victor.p@networkcore.org",
+        description: "Failed to send message. Please try again in a moment, or reach us at hello [at] networkcore [dot] org",
       });
     } finally {
       setIsSubmitting(false);
