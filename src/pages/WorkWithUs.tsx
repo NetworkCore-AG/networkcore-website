@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import ObfuscatedEmail from "@/components/ObfuscatedEmail";
 import { Helmet } from 'react-helmet-async';
 import { z } from 'zod';
 import Navigation from '@/components/Navigation';
@@ -139,7 +140,7 @@ const WorkWithUs = () => {
           variant: 'destructive',
           title: 'Something went wrong',
           description:
-            'Something went wrong saving your application. Please refresh and try again, or reach us at hello [at] networkcore [dot] org.',
+            (<>Something went wrong saving your application. Please refresh and try again, or reach us at <ObfuscatedEmail user="hello" className="underline" />.</>),
         });
         return;
       }
@@ -156,7 +157,7 @@ const WorkWithUs = () => {
         variant: 'destructive',
         title: 'Something went wrong',
         description:
-          'Something went wrong saving your application. Please refresh and try again, or reach us at hello [at] networkcore [dot] org.',
+          (<>Something went wrong saving your application. Please refresh and try again, or reach us at <ObfuscatedEmail user="hello" className="underline" />.</>),
       });
     } finally {
       setSubmitting(false);

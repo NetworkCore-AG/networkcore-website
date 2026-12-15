@@ -13,24 +13,25 @@ import { useEffect, useState } from "react";
  * bundle either.
  */
 
-const USER = "compliance";
 const DOMAIN = ["networkcore", "org"].join(".");
 
 interface ObfuscatedEmailProps {
   className?: string;
+  /** Mailbox before the @. Kept as a separate literal so no full address exists in the bundle. */
+  user?: string;
   /** Text shown in place of the address once hydrated. Defaults to the address. */
   label?: string;
 }
 
-const ObfuscatedEmail = ({ className, label }: ObfuscatedEmailProps) => {
+const ObfuscatedEmail = ({ className, user = "compliance", label }: ObfuscatedEmailProps) => {
   const [address, setAddress] = useState<string | null>(null);
 
   useEffect(() => {
-    setAddress(`${USER}@${DOMAIN}`);
-  }, []);
+    setAddress(`${user}@${DOMAIN}`);
+  }, [user]);
 
   if (!address) {
-    const reversed = `${USER}@${DOMAIN}`.split("").reverse().join("");
+    const reversed = `${user}@${DOMAIN}`.split("").reverse().join("");
     return (
       <span
         className={className}

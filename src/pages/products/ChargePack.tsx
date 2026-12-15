@@ -1,4 +1,5 @@
 import { useState } from "react";
+import ObfuscatedEmail from "@/components/ObfuscatedEmail";
 import { Helmet } from "react-helmet-async";
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
@@ -74,7 +75,7 @@ const ChargePack = () => {
       setEmail("");
       setConsent(false);
     } catch {
-      toast({ variant: "destructive", title: "Error", description: "Failed to send message. Please try again in a moment, or reach us at hello [at] networkcore [dot] org" });
+      toast({ variant: "destructive", title: "Error", description: (<>Failed to send message. Please try again in a moment, or reach us at <ObfuscatedEmail user="hello" className="underline" />.</>) });
     } finally {
       setIsSubmitting(false);
     }

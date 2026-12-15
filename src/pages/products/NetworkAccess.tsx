@@ -1,4 +1,5 @@
 import { useState } from "react";
+import ObfuscatedEmail from "@/components/ObfuscatedEmail";
 import { Helmet } from "react-helmet-async";
 import { Link } from "react-router-dom";
 import Navigation from "@/components/Navigation";
@@ -107,7 +108,7 @@ const NetworkAccess = () => {
       toast({
         variant: "destructive",
         title: "Error",
-        description: "Failed to send message. Please try again in a moment, or reach us at hello [at] networkcore [dot] org",
+        description: (<>Failed to send message. Please try again in a moment, or reach us at <ObfuscatedEmail user="hello" className="underline" />.</>),
       });
     } finally {
       setIsSubmitting(false);

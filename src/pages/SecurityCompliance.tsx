@@ -1,4 +1,5 @@
 import { Helmet } from 'react-helmet-async';
+import ObfuscatedEmail from "@/components/ObfuscatedEmail";
 import Navigation from '@/components/Navigation';
 import Footer from '@/components/Footer';
 
@@ -219,7 +220,7 @@ const SecurityCompliance = () => {
             <Section title="Compliance Enquiries">
 
               <p>
-                For partners, legal counsel, or regulators seeking further detail on NetworkCore's compliance architecture or due diligence materials, contact compliance [at] networkcore [dot] org. A dedicated dataroom is available for serious commercial counterparties under non-disclosure.
+                For partners, legal counsel, or regulators seeking further detail on NetworkCore's compliance architecture or due diligence materials, contact <ObfuscatedEmail className="text-primary underline hover:no-underline" />. A dedicated dataroom is available for serious commercial counterparties under non-disclosure.
               </p>
             </Section>
           </div>

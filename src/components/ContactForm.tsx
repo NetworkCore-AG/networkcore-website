@@ -1,4 +1,5 @@
 import { useState } from "react";
+import ObfuscatedEmail from "@/components/ObfuscatedEmail";
 import { Plus, Minus } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
@@ -125,7 +126,7 @@ const ContactForm = ({ heroMode = false, compact = false, fallbackMessage = "Pri
         toast({
           variant: "destructive",
           title: t('contact:form.error', 'Error'),
-          description: t('contact:form.errorDescription', 'Failed to send message. Please try again in a moment, or reach us at hello [at] networkcore [dot] org'),
+          description: (<>Failed to send message. Please try again in a moment, or reach us at <ObfuscatedEmail user="hello" className="underline" />.</>),
         });
       }
     } finally {
