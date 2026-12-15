@@ -344,7 +344,7 @@ const Navigation = ({ lightHero = false }: { transparent?: boolean; lightHero?: 
                     : 'text-background hover:bg-background/10'
               }`}
             >
-              <a href="https://partners.networkcore.org/login" target="_blank" rel="noopener noreferrer">Sign In</a>
+              <a href="https://partners.networkcore.org/" target="_blank" rel="noopener noreferrer">Sign In</a>
             </Button>
             {isLatamPage && (
               <LangSwitcher transparent={!darkText} isScrolled={darkText} />
@@ -457,7 +457,7 @@ const Navigation = ({ lightHero = false }: { transparent?: boolean; lightHero?: 
                   className="w-full justify-start text-lg font-medium text-foreground hover:bg-foreground/10"
                 >
                   <a
-                    href="https://partners.networkcore.org/login"
+                    href="https://partners.networkcore.org/"
                     target="_blank"
                     rel="noopener noreferrer"
                     onClick={() => setIsMenuOpen(false)}

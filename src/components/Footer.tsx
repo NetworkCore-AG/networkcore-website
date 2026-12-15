@@ -16,7 +16,7 @@ const Footer = () => {
   const { lang } = useParams();
 
   const navItems: { href: string; label: string; external?: boolean; highlight?: boolean; theme?: 'cp' | 'dp' }[] = [
-    { href: 'https://partners.networkcore.org/login', label: 'Sign In', external: true },
+    { href: 'https://partners.networkcore.org/', label: 'Sign In', external: true },
     { href: '/#contact', label: `${t('navigation.contactUs', 'Contact Us')} / Sign Up` },
     { href: '/pricing', label: t('navigation.pricing', 'Pricing') },
     { href: '/blog', label: t('navigation.blog', 'Blog') },
