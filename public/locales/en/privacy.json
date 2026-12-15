@@ -1,52 +1,62 @@
 {
-  "title": "Privacy Policy",
-  "lastUpdated": "Last Updated:",
+  "title": "Privacy Notice",
+  "lastUpdated": "Effective:",
+  "intro": "This notice describes how the NetworkCore Group processes personal data in connection with its website, its services and its business relationships. It is a summary of the NetworkCore Group Data Policy, which sets out the Group's data protection framework in full.",
   "sections": {
-    "introduction": {
-      "title": "1. About This Policy",
-      "content": "NetworkCore AG (\"NetworkCore\", \"we\", \"us\", or \"our\") is committed to protecting your privacy. This website is informational only and does not collect personal data automatically. This Privacy Policy explains how we handle your information when you choose to contact us through our website. We are fully compliant with the General Data Protection Regulation (GDPR)."
+    "whoWeAre": {
+      "title": "1. Who We Are",
+      "content": "NetworkCore AG, Baarerstrasse 43, 6300 Zug, Switzerland, together with its subsidiaries in Mexico, the United States and Canada (\"NetworkCore\", \"we\"), is responsible for the personal data described in this notice. Our Group Data Protection Officer oversees how we handle it and can be reached at the address below."
     },
-    "dataController": {
-      "title": "2. Data Controller",
-      "content": "NetworkCore AG, a company registered in Switzerland, is the data controller responsible for any personal data you provide. For any questions regarding this Privacy Policy or our data practices, please contact us at compliance [at] networkcore [dot] org."
+    "ourRole": {
+      "title": "2. Our Role in EV Charging",
+      "content": "NetworkCore operates interoperability, clearing and settlement infrastructure for electric-vehicle charging between market participants. In providing these services we act predominantly as a processor on behalf of the contracting market participant, which determines the purposes and means of processing and whose privacy notice governs the relationship with the end user."
     },
-    "contactForm": {
-      "title": "3. Contact Form",
-      "content": "When you use our contact form, you voluntarily provide us with personal information including your name, email address, company name, and message content. By submitting the contact form, you consent to NetworkCore receiving and processing this information to respond to your inquiry and communicate with you about potential business opportunities. We will use your contact details solely for the purpose of responding to your request."
+    "whatWeCollect": {
+      "title": "3. What We Collect",
+      "content": "We collect the following categories of personal data:",
+      "items": [
+        "Cookies: limited technical data generated through cookies and similar technologies when our website is used.",
+        "Business contacts and partners: name, company, role, business contact details and our correspondence with you.",
+        "Counterparty onboarding: company and identity information we must check under anti-money-laundering and sanctions rules.",
+        "Charging and settlement: anonymised transaction records needed to route and settle charging sessions."
+      ]
     },
-    "dataUse": {
-      "title": "4. How We Use Your Information",
-      "content": "We use the information you provide through our contact form exclusively to: respond to your inquiries; provide information about our EV charging platform services; communicate with you about potential business partnerships. We do not use your information for marketing purposes without your explicit consent."
-    },
-    "dataSharing": {
-      "title": "5. Data Sharing",
-      "content": "We do not sell, trade, or rent your personal information to third parties. Your information may only be shared when required by law or to protect our legal rights."
-    },
-    "thirdPartyLinks": {
-      "title": "6. Third-Party Links",
-      "content": "Our website may contain links to third-party websites and external resources. We are not responsible for the privacy practices or content of these external sites. We encourage you to review the privacy policies of any third-party websites you visit. Clicking on external links is at your own discretion and risk."
-    },
-    "dataSecurity": {
-      "title": "7. Data Security",
-      "content": "We implement appropriate technical and organizational measures to protect any personal data you provide against unauthorized access, alteration, or disclosure."
-    },
-    "yourRights": {
-      "title": "8. Your Rights (GDPR)",
-      "content": "Under GDPR, you have the right to: access the personal data we hold about you; request correction of inaccurate data; request deletion of your data; withdraw your consent at any time. To exercise any of these rights, please contact us at compliance [at] networkcore [dot] org."
+    "whyWeUseIt": {
+      "title": "4. Why We Use It",
+      "content": "Personal data is processed for the provision, security and continuity of our services, the administration of commercial relationships, compliance with statutory and regulatory obligations to which the Group is subject, and, where applicable, communications to which the data subject has consented. Each processing activity rests on an appropriate legal basis under applicable law, namely contractual necessity, legal obligation, legitimate interest or consent, the latter being revocable at any time with effect for the future."
     },
     "cookies": {
-      "title": "9. Cookies",
-      "content": "Our website uses only essential cookies necessary for the website to function properly. We do not use tracking or advertising cookies."
+      "title": "5. Cookies",
+      "content": "Strictly necessary cookies are deployed to ensure the functionality and integrity of the website. Any non-essential cookies are deployed only on the basis of the user's prior consent where required by applicable law."
     },
-    "changes": {
-      "title": "10. Changes to This Policy",
-      "content": "We may update this Privacy Policy from time to time. Any changes will be posted on this page with an updated revision date."
+    "whoWeShareWith": {
+      "title": "6. Who We Share It With",
+      "content": "Personal data is disclosed only to the extent necessary: to Group entities under a common intra-group data transfer framework; to service providers acting as processors under written data processing terms; to contracting market participants within the scope of the relevant service; and to competent authorities where required by law. NetworkCore does not sell personal data."
     },
-    "contact": {
-      "title": "11. Contact Us",
-      "content": "If you have any questions about this Privacy Policy, please contact us at:",
-      "email": "Email: compliance [at] networkcore [dot] org",
-      "address": "NetworkCore AG, Switzerland"
+    "internationalTransfers": {
+      "title": "7. International Transfers",
+      "content": "Personal data may be processed outside the data subject's country of residence, including in the United States. Cross-border transfers are made subject to appropriate safeguards recognised under applicable law, including adequacy decisions and certification frameworks, standard contractual clauses or equivalent contractual protections."
+    },
+    "howWeProtectIt": {
+      "title": "8. How We Protect It",
+      "content": "NetworkCore applies technical and organisational measures appropriate to the risk, including encryption, access management, logging and periodic independent testing, and binds all persons with access to personal data to confidentiality."
+    },
+    "retention": {
+      "title": "9. How Long We Keep It",
+      "content": "Personal data is retained only for as long as necessary for the purposes for which it was collected or as required by applicable statutory retention obligations, after which it is deleted or irreversibly anonymised."
+    },
+    "yourRights": {
+      "title": "10. Your Rights",
+      "content": "Subject to applicable law, data subjects may exercise rights of access, rectification, erasure, restriction, objection, data portability and withdrawal of consent."
+    },
+    "children": {
+      "title": "11. Children",
+      "content": "Our services are directed at businesses and are not intended for children. We do not knowingly process personal data of children."
+    },
+    "changesAndContact": {
+      "title": "12. Changes and Contact",
+      "content": "NetworkCore may amend this notice from time to time; the version published on our website, with its effective date, prevails. Enquiries may be addressed to the Group Data Protection Officer at the address below.",
+      "address": "NetworkCore AG, Baarerstrasse 43, 6300 Zug, Switzerland"
     }
   }
 }

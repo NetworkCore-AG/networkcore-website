@@ -1,5 +1,6 @@
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
+import ObfuscatedEmail from "@/components/ObfuscatedEmail";
 import { useTranslation } from 'react-i18next';
 import { Helmet } from 'react-helmet-async';
 
@@ -7,31 +8,35 @@ const PrivacyPolicy = () => {
   const { t } = useTranslation('privacy');
 
   const sections = [
-    'introduction',
-    'dataController',
-    'contactForm',
-    'dataUse',
-    'dataSharing',
-    'thirdPartyLinks',
-    'dataSecurity',
-    'yourRights',
+    'whoWeAre',
+    'ourRole',
+    'whatWeCollect',
+    'whyWeUseIt',
     'cookies',
-    'changes',
-    'contact'
+    'whoWeShareWith',
+    'internationalTransfers',
+    'howWeProtectIt',
+    'retention',
+    'yourRights',
+    'children',
+    'changesAndContact'
   ];
+
+  // Sections that close with the contact address.
+  const emailSections = ['whoWeAre', 'changesAndContact'];
 
   return (
     <div className="min-h-screen bg-background">
       <Helmet>
-        <title>Privacy Policy | NetworkCore AG</title>
+        <title>Privacy Notice | NetworkCore AG</title>
         <meta name="description" content="NetworkCore AG Privacy Policy. Learn how we handle your personal data, GDPR compliance, cookies, and your rights when using our EV charging platform services." />
-        <meta property="og:title" content="Privacy Policy | NetworkCore AG" />
+        <meta property="og:title" content="Privacy Notice | NetworkCore AG" />
         <meta property="og:description" content="NetworkCore AG Privacy Policy. Learn how we handle your personal data, GDPR compliance, cookies, and your rights when using our EV charging platform services." />
         <meta property="og:image" content="https://networkcore.org/images/og-image.jpg" />
         <meta property="og:url" content="https://networkcore.org/privacy" />
         <meta property="og:type" content="website" />
         <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:title" content="Privacy Policy | NetworkCore AG" />
+        <meta name="twitter:title" content="Privacy Notice | NetworkCore AG" />
         <meta name="twitter:description" content="How we handle personal data, GDPR compliance, cookies, and your rights." />
         <meta name="twitter:image" content="https://networkcore.org/images/og-image.jpg" />
         <link rel="canonical" href="https://networkcore.org/privacy" />
@@ -47,7 +52,10 @@ const PrivacyPolicy = () => {
               {t('title')}
             </h1>
             <p className="text-sm text-muted-foreground">
-              <strong>{t('lastUpdated')}</strong> January 15, 2026
+              <strong>{t('lastUpdated')}</strong> 14 December 2026
+            </p>
+            <p className="mx-auto mt-6 max-w-3xl text-left text-muted-foreground leading-relaxed">
+              {t('intro')}
             </p>
           </div>
 
@@ -80,11 +88,28 @@ const PrivacyPolicy = () => {
                   {t(`sections.${section}.content`)}
                 </p>
 
-                {/* Contact section additional info */}
-                {section === 'contact' && (
+                {/* Bulleted detail, where the section has it */}
+                {t(`sections.${section}.items`, { returnObjects: true, defaultValue: [] }) instanceof Array &&
+                  (t(`sections.${section}.items`, { returnObjects: true, defaultValue: [] }) as string[]).length > 0 && (
+                    <ul className="mb-4 space-y-2">
+                      {(t(`sections.${section}.items`, { returnObjects: true, defaultValue: [] }) as string[]).map((item) => (
+                        <li key={item} className="flex items-start gap-3 text-muted-foreground leading-relaxed">
+                          <span aria-hidden="true" className="mt-2 h-1 w-1 flex-shrink-0 rounded-full bg-muted-foreground/60" />
+                          <span>{item}</span>
+                        </li>
+                      ))}
+                    </ul>
+                  )}
+
+                {/* Contact details */}
+                {emailSections.includes(section) && (
                   <div className="mt-4 p-4 bg-muted/30 rounded-lg border border-border/50">
-                    <p className="text-foreground font-medium">{t('sections.contact.email')}</p>
-                    <p className="text-muted-foreground">{t('sections.contact.address')}</p>
+                    <p className="text-foreground font-medium">
+                      <ObfuscatedEmail className="text-primary underline hover:no-underline" />
+                    </p>
+                    {section === 'changesAndContact' && (
+                      <p className="text-muted-foreground">{t('sections.changesAndContact.address')}</p>
+                    )}
                   </div>
                 )}
               </section>
@@ -94,7 +119,7 @@ const PrivacyPolicy = () => {
           {/* Footer note */}
           <div className="mt-16 pt-8 border-t border-border">
             <p className="text-sm text-muted-foreground text-center">
-              This Privacy Policy is governed by Swiss law and complies with the General Data Protection Regulation (GDPR). For inquiries: compliance [at] networkcore [dot] org
+              This notice is governed by Swiss law. For enquiries, contact the Group Data Protection Officer.
             </p>
           </div>
         </div>
