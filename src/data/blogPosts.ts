@@ -63,6 +63,202 @@ export const calculateReadingTime = (content: string): number => {
 // Add your blog posts here - newest first
 export const blogPosts: BlogPost[] = [
   {
+    slug: "ev-charging-procurement-strategy",
+    title: "EV Charging Procurement Strategy: Decide What You Are Buying Before You Decide Who From",
+    excerpt: "There are two charging procurements and they are not alternatives on one shortlist. Buying assets is a capital project with the utility on the critical path. Buying access is a commercial agreement with six questions attached. The costly error is running the first when you only needed the second.",
+    content: `
+<p>The conclusion first: a sound <strong class="text-primary">EV charging procurement strategy</strong> begins with a question most organisations skip, which is what they are actually buying. There are two answers and they lead to completely different exercises.</p>
+
+<p>Buying assets means hardware, connectors, grid capacity, management software and a multi-year operating commitment, with a critical path set by your utility rather than your vendors, and decisions that are expensive or impossible to reverse. Buying access means a commercial agreement for charging your people or your customers already need, with no capex, no estate and no connector risk.</p>
+
+<p>Both are legitimate. They are not alternatives on a single shortlist, they are different procurement programmes, and the most costly error in this category is running the first when you only needed the second. This guide sets out how to tell them apart, what each actually involves, and where the regional traps sit.</p>
+
+<h2>The first question, and why it decides everything</h2>
+
+<p>Procurement teams are usually brought in once a requirement is defined, which in charging means they often inherit a premise rather than test it. The premise is almost always "we need chargers." Sometimes that is right. Frequently it is not.</p>
+
+<p>The honest test is a single question: does your organisation need to own and operate charging infrastructure, or does it need its people and customers to be able to charge?</p>
+
+<p>They sound similar and they are not.</p>
+
+<p><strong class="text-primary">You need to own infrastructure</strong> when charging is at a location you control, for vehicles that return there predictably, where the volume justifies the capital, or where charging is itself the business you are in. A logistics depot. A hotel car park. A public charging network.</p>
+
+<p><strong class="text-primary">You need access</strong> when the charging happens away from locations you control, on journeys you do not plan, for people who may be anywhere. A sales fleet. A rental customer. An app's users. A company car scheme.</p>
+
+<p>Most organisations need both, in different proportions, and the mistake is treating a mixed requirement as a single procurement. Depot charging for the predictable base load is an asset purchase. Everything else is an access purchase. Running one process for both produces a capex programme sized for a problem that access would have solved at a fraction of the cost.</p>
+
+<p>The financial consequence is substantial, which is why this is a CFO question rather than a facilities one. Assets mean capital, depreciation, grid connection liabilities, maintenance obligations and a ten-year commitment to technology decisions made today. Access means an operating cost that scales with use and stops when you stop. The two sit in entirely different places on the balance sheet and carry entirely different risk.</p>
+
+<h2>Branch one: buying assets</h2>
+
+<p>If you genuinely need infrastructure, here is what the procurement actually involves. Most of the difficulty is not where buyers expect it.</p>
+
+<h3>The hardware decision is a timing bet, not a spec comparison</h3>
+
+<p>Charger selection is usually run as a feature and price comparison. The larger risk is temporal, because you are buying a ten-year asset into a market whose standards are still moving.</p>
+
+<p>Connectors are the live risk in 2027, and it is regional.</p>
+
+<ul>
+  <li><strong class="text-primary">North America</strong> is mid-transition. CCS1 was the standard, NACS is becoming it, and most manufacturers have committed to the change. Hardware bought today will operate through a period when both are in the field. Dual-connector capability or a documented retrofit path is not a nice-to-have, it is the whole decision.</li>
+  <li><strong class="text-primary">Europe</strong> is settled. CCS2 for DC, Type 2 for AC, with <a href="https://www.ampeco.com/ebooks/afir-compliance-complete-guide/" target="_blank" rel="noopener noreferrer" class="text-primary underline hover:no-underline">AFIR</a> reinforcing both. This is the one region where connector choice is genuinely straightforward.</li>
+  <li><strong class="text-primary">China</strong> runs GB/T, with ChaoJi in development as the successor. A rollout specified now should understand where that transition sits.</li>
+  <li><strong class="text-primary">Latin America</strong> carries the real fragmentation risk. Multiple connector types coexist across the region, with no single standard having won, which means a multi-country rollout faces a choice between specifying per market and over-specifying everywhere.</li>
+</ul>
+
+<p>Beyond connectors, the questions that matter at procurement rather than at installation:</p>
+
+<ul>
+  <li><strong class="text-primary">Power, and the upgrade path.</strong> Not only what it delivers now, but whether cabling, switchgear and civil works permit an upgrade without re-trenching. In Europe this is immediate: on the TEN-T core network each pool had to reach 400 kW with at least one 150 kW point by the end of 2025, rising to 600 kW with at least two 150 kW points by the end of 2027. The comprehensive network reaches 300 kW per pool with one 150 kW point across at least half its length over the same horizon. Anyone who treated 2025 as the finish line has a capital programme they may not have budgeted, and operators serving heavy vehicles face a steeper curve again.</li>
+  <li><strong class="text-primary">Protocol version, and certification.</strong> OCPP 2.0.1 is the practical floor for European data and transparency obligations, with 2.1 now available. Ask which version is certified through the Open Charge Alliance's programme, which uses neutral third-party laboratories, rather than which version is claimed. Certification is also a funding prerequisite in several countries.</li>
+  <li><strong class="text-primary">Metrology.</strong> If you bill by the kilowatt-hour, the meter is regulated. German calibration law requires certified, calibrated meters with driver-verifiable records, and equivalents exist elsewhere. This is a hardware and certification decision that cannot be retrofitted cheaply.</li>
+  <li><strong class="text-primary">Serviceability.</strong> Who fixes it, how fast, under what agreement, and with what parts availability in your market. Uptime commitments are worth what the service network behind them is worth.</li>
+</ul>
+
+<h3>The grid connection is your critical path</h3>
+
+<p>The most commonly mis-sequenced item in EV charging procurement strategy, and the one that most often derails programme timelines.</p>
+
+<p>Grid connection lead times routinely run twelve to twenty-four months, and in constrained areas longer. That frequently exceeds the entire hardware procurement and installation cycle combined. The practical consequence is that the utility, not the vendor, sets your delivery date.</p>
+
+<p>Three implications for how the procurement should run:</p>
+
+<ul>
+  <li><strong class="text-primary">Start the grid application before the vendor selection.</strong> The connection enquiry is the long pole and it does not depend on which charger you choose.</li>
+  <li><strong class="text-primary">Treat connection capacity as an asset in its own right.</strong> It is expensive, slow and sometimes impossible to replicate, and it appreciates while the hardware bolted to it depreciates. If you are acquiring an existing site rather than building, price the connection separately. The wider argument is in <a href="/blog/ev-charging-value-chain" class="text-primary underline hover:no-underline">The EV Charging Value Chain</a>.</li>
+  <li><strong class="text-primary">Evaluate storage as an alternative to an upgrade.</strong> Battery storage behind the chargers can deliver peak power a modest connection could not support, and in markets with high renewable penetration it also opens energy arbitrage. This has moved from exotic to mainstream and belongs in the options analysis rather than as an afterthought.</li>
+</ul>
+
+<h3>The CPMS is a buy, almost without exception</h3>
+
+<p>Charger management software is necessary if you operate chargers. It is also a software product you should purchase rather than construct.</p>
+
+<p>The reasoning is a compliance argument rather than a capability one. A management system must track OCPP versions as they move, satisfy access and payment mandates, produce open real-time data in prescribed formats, meet uptime reporting obligations, and handle certified metering where law requires it. None of that is static and none of it moves on your timetable. Building it means owning a permanent regulatory maintenance commitment in a field actively being rewritten.</p>
+
+<p>The evaluation criteria that matter are set out in <a href="/blog/charging-management-software" class="text-primary underline hover:no-underline">Charging Management Software</a>, and the build decision itself in <a href="/blog/build-vs-buy-ev-charging-platform" class="text-primary underline hover:no-underline">Build vs Buy EV Charging Platform</a>. The question of what a non-operator actually needs instead is in <a href="/blog/ev-charging-backend" class="text-primary underline hover:no-underline">EV Charging Backend</a>.</p>
+
+<p>In procurement terms, interrogate protocol depth and certification, proven compatibility with the hardware you are actually buying, compliance coverage in every market you operate, and above all exit terms. If leaving requires a project rather than a decision, you have bought a dependency.</p>
+
+<h3>Compliance is a filter, not a checkbox</h3>
+
+<p>Here is the sequencing error that costs the most, and it is nearly universal.</p>
+
+<p>Most procurement runs: define the requirement, shortlist vendors, compare on price and features, select, then check compliance during contracting. In charging that order is backwards, because compliance obligations frequently eliminate options outright rather than merely adding conditions.</p>
+
+<p>A charger that cannot reach the protocol version your market's data rules require is not a cheaper option, it is not an option. A meter that does not meet local calibration law cannot legally bill. Hardware without the right certification may disqualify you from funding you were counting on in the business case. These are binary and they are regional.</p>
+
+<p>Apply the compliance filter to the longlist, before price enters the conversation. The full regulatory map is in <a href="/blog/cpo-licensing-requirements" class="text-primary underline hover:no-underline">CPO Licensing Requirements</a>.</p>
+
+<h2>Branch two: buying access</h2>
+
+<p>If your requirement is that people can charge rather than that you own chargers, the procurement is a different and far shorter exercise. No capex, no connectors, no grid applications, no estate.</p>
+
+<p>The temptation is to treat it as trivial because the deliverable is a contract rather than infrastructure. It is not trivial, but the criteria are few and they are commercial.</p>
+
+<ul>
+  <li><strong class="text-primary">Coverage.</strong> Does it reach the operators in the markets your people actually drive in, including cross-border where relevant? Coverage is the only criterion where there is no workaround.</li>
+  <li><strong class="text-primary">Price integrity.</strong> Does the price the user sees match the amount billed, and is it the operator's real tariff or an intermediary markup? This determines both your cost and your dispute volume. See <a href="/blog/ev-charging-pricing-transparency" class="text-primary underline hover:no-underline">EV Charging Pricing Transparency</a>.</li>
+  <li><strong class="text-primary">Commercial model.</strong> Is there a fee for access regardless of use, or do you pay only for sessions delivered? Access fees are a fixed cost against a variable benefit, which is the wrong shape for most buyers.</li>
+  <li><strong class="text-primary">Settlement and invoicing.</strong> When does money move, and do you receive one consolidated, compliant invoice stream with correct tax per jurisdiction, or many? For a finance team this is frequently the deciding criterion, because the administrative load of reconciling multi-operator, multi-country charging is the hidden cost nobody prices at selection.</li>
+  <li><strong class="text-primary">Risk allocation.</strong> Who is merchant of record, who carries chargebacks, who assembles dispute evidence, and what happens when a session fails.</li>
+  <li><strong class="text-primary">Exit.</strong> What does leaving involve, and do you take your data with you.</li>
+</ul>
+
+<p>Six questions. Answerable in a meeting, not a programme.</p>
+
+<h2>How to tell which branch you are in</h2>
+
+<p>A test that takes five minutes and saves considerably more.</p>
+
+<div class="overflow-x-auto my-8">
+  <table class="w-full border-collapse text-left text-sm md:text-base">
+    <thead>
+      <tr class="border-b border-border">
+        <th class="py-3 pr-4 font-semibold text-foreground">Question</th>
+        <th class="py-3 pr-4 font-semibold text-foreground">Assets</th>
+        <th class="py-3 pr-4 font-semibold text-foreground">Access</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr class="border-b border-border/50"><td class="py-3 pr-4 font-medium text-foreground">Where does the charging happen?</td><td class="py-3 pr-4 text-foreground/80">Sites you control</td><td class="py-3 pr-4 text-foreground/80">Anywhere</td></tr>
+      <tr class="border-b border-border/50"><td class="py-3 pr-4 font-medium text-foreground">Is the dwell predictable?</td><td class="py-3 pr-4 text-foreground/80">Yes, returns to base</td><td class="py-3 pr-4 text-foreground/80">No</td></tr>
+      <tr class="border-b border-border/50"><td class="py-3 pr-4 font-medium text-foreground">Is there capital available and a case for it?</td><td class="py-3 pr-4 text-foreground/80">Yes</td><td class="py-3 pr-4 text-foreground/80">Not required</td></tr>
+      <tr class="border-b border-border/50"><td class="py-3 pr-4 font-medium text-foreground">Do you want to operate infrastructure?</td><td class="py-3 pr-4 text-foreground/80">Yes, or must</td><td class="py-3 pr-4 text-foreground/80">No</td></tr>
+      <tr class="border-b border-border/50"><td class="py-3 pr-4 font-medium text-foreground">What is the time to value?</td><td class="py-3 pr-4 text-foreground/80">12 to 24 months</td><td class="py-3 pr-4 text-foreground/80">Weeks</td></tr>
+      <tr class="border-b border-border/50"><td class="py-3 pr-4 font-medium text-foreground">What happens if the requirement changes?</td><td class="py-3 pr-4 text-foreground/80">Stranded asset</td><td class="py-3 pr-4 text-foreground/80">Stop paying</td></tr>
+      <tr class="border-b border-border/50"><td class="py-3 pr-4 font-medium text-foreground">Does the business case survive a technology shift?</td><td class="py-3 pr-4 text-foreground/80">Must be tested</td><td class="py-3 pr-4 text-foreground/80">Not your exposure</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<p>Score it honestly across your actual requirement. Most organisations find that a minority of their charging need justifies assets and the majority is an access requirement that has been carried along inside an infrastructure project because nobody separated them at the start.</p>
+
+<p>The fleet version of this split, depot for the predictable base and access for everything else, is set out in <a href="/blog/charging-infrastructure-for-fleets" class="text-primary underline hover:no-underline">Charging Infrastructure for Fleets</a>.</p>
+
+<h2>Where NetworkCore sits in this</h2>
+
+<p>Squarely in branch two, and worth stating plainly rather than implying.</p>
+
+<p>NetworkCore does not sell chargers, does not license a CPMS, and does not compete with either. If you are running an asset procurement, we are not on that shortlist and should not be.</p>
+
+<p>Where we fit is the access requirement, either as the whole answer or alongside an asset programme as the layer that covers everything the depot cannot. One connection reaches every operator on the network. The operator's transparent public price is transmitted intact, so the amount billed matches the amount displayed. Settlement is fast, consolidated, and arrives as one compliant invoice stream with tax handled per jurisdiction. There is no access or membership fee, with a commission earned only on sessions actually delivered, which means an access agreement costs nothing while unused.</p>
+
+<p>For a CFO, the relevant characteristics are that it is operating rather than capital expenditure, it scales with use, it requires no estate, it carries no connector or technology risk, and it can be stopped. Those are not small differences from the alternative. The detail is on <a href="/distribution-partners" class="text-primary underline hover:no-underline">Distribution Partners</a> and <a href="/products/network-access" class="text-primary underline hover:no-underline">Network Access</a>, with the commercial structure on our <a href="/pricing" class="text-primary underline hover:no-underline">pricing page</a>.</p>
+
+<h2>A procurement checklist</h2>
+
+<p><strong class="text-primary">If you are buying assets:</strong></p>
+
+<ul>
+  <li>Start the grid connection enquiry first. It is the critical path.</li>
+  <li>Apply compliance as a filter to the longlist, before price.</li>
+  <li>Resolve connector strategy per region, with a documented transition path in North America and a per-market decision in Latin America.</li>
+  <li>Specify the power upgrade path in the civil works, not just the hardware.</li>
+  <li>Confirm protocol version and third-party certification, not vendor claims.</li>
+  <li>Confirm metrology compliance where you will bill by kilowatt-hour.</li>
+  <li>Buy the CPMS, and check its exit terms before its features.</li>
+  <li>Evaluate storage against a grid upgrade, including energy market optionality.</li>
+  <li>Price land and connection capacity separately from hardware in any acquisition.</li>
+  <li>Model the business case against utilisation scenarios, not a single assumption.</li>
+</ul>
+
+<p><strong class="text-primary">If you are buying access:</strong></p>
+
+<ul>
+  <li>Confirm coverage in the markets your people actually drive in.</li>
+  <li>Confirm the displayed price and the billed amount are the same number.</li>
+  <li>Establish whether you pay for access or only for delivered sessions.</li>
+  <li>Confirm consolidated, compliant invoicing with correct per-jurisdiction tax.</li>
+  <li>Establish who carries disputes, chargebacks and failed sessions.</li>
+  <li>Confirm the exit terms and data portability.</li>
+</ul>
+
+<p>If you are doing both, run them as two processes. They share a word and almost nothing else.</p>
+
+<h2>The position</h2>
+
+<p>EV charging procurement strategy fails most often at the first question rather than the last. Organisations define a requirement as "we need chargers," run a capital programme, and discover that most of their actual need was for people to be able to charge somewhere they do not control.</p>
+
+<p>If you genuinely need infrastructure, run it as the capital project it is. Lead with the grid connection, filter on compliance before price, treat connector choice as a regional timing decision, buy the management software, and model utilisation honestly.</p>
+
+<p>If you need access, it is a commercial agreement with six questions attached, it carries no capital risk, and you can have it running in weeks.</p>
+
+<p>Most organisations need a little of the first and a lot of the second. The procurement discipline that matters is refusing to let the second hide inside the first.</p>
+
+<p>Reach the team at <a href="/#contact" class="text-primary underline hover:no-underline">networkcore.org</a> to discuss the access side of your requirement.</p>
+
+<p><a href="/#contact" class="text-primary underline hover:no-underline">Talk to our team →</a> · <a href="/how-it-works" class="text-primary underline hover:no-underline">See how it works →</a> · <a href="/charging-partners" class="text-primary underline hover:no-underline">For charge point operators →</a></p>
+`,
+    featuredImage: "/images/blog/ev-charging-procurement-strategy.jpg",
+    category: "Strategy",
+    author: "NetworkCore Team",
+    publishedAt: "2026-12-16",
+    published: true,
+    metaTitle: "EV Charging Procurement Strategy | NetworkCore",
+    metaDescription: "Buying charging assets and buying charging access are different procurement programmes. How to tell which you need, what each involves, the regional connector traps, and why the grid connection sets your delivery date.",
+    tags: ["EV Charging Procurement Strategy", "Strategy", "Fleets", "Charge Point Operators", "Compliance", "AFIR"]
+  },
+  {
     slug: "ev-charging-value-chain",
     title: "The EV Charging Value Chain: Who Does What, and Where the Money Actually Accrues",
     excerpt: "The EV charging value chain has eleven commercial roles and value does not distribute evenly across them. It concentrates where scarcity sits: grid-connected sites and driver relationships. The problem is that those two are held by different parties, and the link between them was built last and built badly.",
