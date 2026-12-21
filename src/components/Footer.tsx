@@ -41,7 +41,7 @@ const Footer = () => {
     { href: '/work-with-us', label: 'Work With Us' },
     { href: '/how-it-works', label: 'How It Works' },
     { href: '/security-compliance', label: 'Security & Compliance' },
-    { href: '/esg-policy', label: 'ESG Policy' },
+    { href: '/documents/networkcore-esg-policy.pdf', label: 'ESG Policy', external: true },
     { href: '/privacy', label: t('footer.privacyPolicy', 'Privacy Policy') },
   ];
 
